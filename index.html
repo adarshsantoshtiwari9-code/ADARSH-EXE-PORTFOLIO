@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,16 +8,21 @@
 
     <meta name="description"
         content="ADARSH.EXE — Adarsh Tiwari's technology and creative portfolio, featuring web development, Python, AI, data science and design projects.">
+
     <meta name="author" content="Adarsh Tiwari">
     <meta name="theme-color" content="#080f1e">
 
     <title>ADARSH.EXE | Curiosity Beyond Code</title>
 
-    <!-- Existing project stylesheet and JavaScript are retained. -->
+    <!-- MAIN STYLESHEET -->
     <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- MAIN JAVASCRIPT -->
     <script src="assets/js/script.js" defer></script>
 
-    <!-- Styles for the new project/capability detail dialog. -->
+
+    <!-- ================= DETAIL POPUP STYLES ================= -->
+
     <style>
         .detail-dialog {
             width: min(760px, calc(100% - 32px));
@@ -177,22 +183,42 @@
             }
 
             @keyframes detail-dialog-in {
-                from { opacity: 0; transform: translateY(8px) scale(0.99); }
-                to { opacity: 1; transform: translateY(0) scale(1); }
+                from {
+                    opacity: 0;
+                    transform: translateY(8px) scale(0.99);
+                }
+
+                to {
+                    opacity: 1;
+                    transform: translateY(0) scale(1);
+                }
             }
         }
     </style>
 
+
+    <!-- ================= PROJECT GALLERY STYLES ================= -->
+
     <style>
-        /* Project image gallery inside detail popups */
         .detail-dialog__gallery {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+            grid-template-columns: repeat(
+                auto-fit,
+                minmax(min(100%, 220px), 1fr)
+            );
             gap: 14px;
             margin: 18px 0;
         }
-        .detail-dialog__gallery:empty { display: none; }
-        .detail-dialog__gallery figure { margin: 0; min-width: 0; }
+
+        .detail-dialog__gallery:empty {
+            display: none;
+        }
+
+        .detail-dialog__gallery figure {
+            margin: 0;
+            min-width: 0;
+        }
+
         .detail-dialog__gallery img {
             display: block;
             width: 100%;
@@ -202,12 +228,14 @@
             border: 1px solid rgba(148, 163, 184, 0.25);
             border-radius: 12px;
         }
+
         .detail-dialog__gallery figcaption {
             margin-top: 7px;
             color: inherit;
             font-size: 0.85rem;
             opacity: 0.8;
         }
+
         .detail-dialog__image-note {
             margin: 12px 0;
             padding: 12px 14px;
@@ -220,14 +248,59 @@
 
 </head>
 
+
 <body>
 
-    <!-- ================= HEADER ================= -->
+
+    <!-- =====================================================
+         1. HEADER
+         Logo LEFT | Navigation CENTER | Let's Talk RIGHT
+         ===================================================== -->
+
     <header class="site-header">
+
         <div class="container navigation">
+
+
+            <!-- BRAND LOGO -->
+
             <a href="#home" class="brand" aria-label="ADARSH.EXE Home">
-                ADARSH<span>.EXE</span>
+
+                <img
+                    src="assets/images/adarsh-exe-logo.jpg"
+                    alt="ADARSH.EXE Logo">
+
             </a>
+
+
+            <!-- MAIN NAVIGATION -->
+
+            <nav
+                class="navigation-links"
+                id="primary-navigation"
+                aria-label="Main navigation">
+
+                <a href="#home">Home</a>
+
+                <a href="#work">Projects</a>
+
+                <a href="#about">About</a>
+
+                <a href="#capabilities">Capabilities</a>
+
+                <a href="#contact">Contact</a>
+
+            </nav>
+
+
+            <!-- HEADER CONTACT BUTTON -->
+
+            <a href="#contact" class="navigation-contact">
+                Let's Talk
+            </a>
+
+
+            <!-- MOBILE MENU BUTTON -->
 
             <button
                 class="menu-toggle"
@@ -235,515 +308,1480 @@
                 aria-label="Toggle navigation menu"
                 aria-controls="primary-navigation"
                 aria-expanded="false">
+
                 <span></span>
                 <span></span>
                 <span></span>
+
             </button>
 
-            <nav class="navigation-links" id="primary-navigation" aria-label="Main navigation">
-                <a href="#home">Home</a>
-                <a href="#work">Projects</a>
-                <a href="#about">About</a>
-                <a href="#capabilities">Capabilities</a>
-                <a href="#contact">Contact</a>
-            </nav>
-
-            <a href="#contact" class="navigation-contact">Let's Talk</a>
         </div>
+
     </header>
 
+
+
     <main>
-        <!-- ================= HOME / HERO ================= -->
+
+
+        <!-- =====================================================
+             2. HOME / HERO SECTION
+             ===================================================== -->
+
         <section class="hero" id="home">
+
             <div class="container hero-content">
+
+
+                <!-- MAIN INTRODUCTION -->
+
                 <div class="hero-text">
-                    <p class="hero-label">MULTI-DISCIPLINARY TECHNOLOGY EXPLORER</p>
-                    <h1>Building Ideas<br>Beyond <span>Code.</span></h1>
+
+
+                    <!-- H1: WELCOME -->
+
+                    <h1 class="hero-label">
+                        WELCOME TO ADARSH.EXE
+                    </h1>
+
+
+                    <!-- H2: BRAND TAGLINE -->
+
+                    <h2 class="hero-title">
+                        Curiosity Beyond
+                        <span>Code.</span>
+                    </h2>
+
+
+                    <!-- INTRODUCTION DESCRIPTION -->
+
                     <p class="hero-description">
-                        I'm Adarsh Tiwari, a technology enthusiast exploring Web Development,
-                        Artificial Intelligence, Machine Learning and Data Science.
-                        I believe in thinking first, creating with purpose and using technology
-                        to turn ideas into reality.
+
+                        I'm Adarsh Tiwari — a multidisciplinary technology
+                        explorer passionate about programming, creative
+                        design and building meaningful digital experiences.
+
+                        This is my digital space to explore ideas, showcase
+                        projects, experiment with technology and turn
+                        curiosity into something real.
+
                     </p>
+
+
+                    <!-- HERO BUTTONS -->
+
                     <div class="hero-actions">
-                        <a href="#work" class="btn btn-primary">Explore My Work</a>
-                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+
+                        <a href="#work" class="btn btn-primary">
+                            Explore My Work
+                        </a>
+
+                        <a href="#contact" class="btn btn-secondary">
+                            Let's Connect
+                        </a>
+
                     </div>
+
                 </div>
+
+
+
+                <!-- BRAND INTRODUCTION CARD -->
 
                 <div class="hero-visual">
+
                     <div class="hero-card">
-                        <p class="hero-card-label">THE ADARSH.EXE MINDSET</p>
-                        <h2>Think.<br>Build.<br>Innovate.</h2>
-                        <p>Curiosity Beyond Code.</p>
+
+                        <p class="hero-card-label">
+                            THINK • CREATE • EXECUTE
+                        </p>
+
+                        <h2>
+                            Explore.<br>
+                            Learn.<br>
+                            <span>Build.</span>
+                        </h2>
+
+                        <p>
+                            A digital space for ideas, creativity,
+                            technology and continuous learning.
+                        </p>
+
                         <div class="hero-tags">
+
                             <span>Technology</span>
-                            <span>Creativity</span>
-                            <span>Innovation</span>
+
+                            <span>Programming</span>
+
+                            <span>Creative Design</span>
+
+                            <span>AI & Data Science</span>
+
                         </div>
+
                     </div>
+
                 </div>
+
             </div>
+
         </section>
 
-        <!-- ================= PROJECTS / WORK ================= -->
+
+
+        <!-- =====================================================
+             3. PROJECTS / WORK SECTION
+             ===================================================== -->
+
         <section class="work-section" id="work">
+
             <div class="container">
+
+
                 <div class="section-heading">
-                    <p class="section-label">SELECTED WORK</p>
-                    <h2>Projects & <span>Experiments</span></h2>
-                    <p>A collection of ideas, creative experiments and technology projects.</p>
+
+                    <p class="section-label">
+                        SELECTED WORK
+                    </p>
+
+                    <h2>
+                        Projects & <span>Experiments</span>
+                    </h2>
+
+                    <p>
+                        A collection of ideas, creative experiments
+                        and technology projects.
+                    </p>
+
                 </div>
+
+
 
                 <div class="project-grid">
-                    <!-- Project 1: Gyan Kavach -->
+
+
+                    <!-- PROJECT 1: GYAN KAVACH -->
+
                     <article class="project-card">
+
                         <div class="project-content">
-                            <p class="project-category">SMART EDUCATION</p>
+
+                            <p class="project-category">
+                                SMART EDUCATION
+                            </p>
+
                             <h3>Gyan Kavach</h3>
+
                             <p>
-                                A team-based smart education project exploring digital solutions
-                                for students and educational environments.
+                                A team-based smart education project exploring
+                                digital solutions for students and educational
+                                environments.
                             </p>
+
                             <div class="project-tags">
+
                                 <span>Education</span>
+
                                 <span>Technology</span>
+
                                 <span>Hackathon</span>
+
                             </div>
-                            <a href="#project-details" class="project-link"
-                                data-detail-type="project" data-detail-id="gyan-kavach"
+
+                            <a
+                                href="#project-details"
+                                class="project-link"
+                                data-detail-type="project"
+                                data-detail-id="gyan-kavach"
                                 aria-haspopup="dialog">
+
                                 View Project Details
+
                             </a>
+
                         </div>
+
                     </article>
 
-                    <!-- Project 2: Arywarth Food -->
+
+
+                    <!-- PROJECT 2: ARYWARTH FOOD -->
+
                     <article class="project-card">
+
                         <div class="project-content">
-                            <p class="project-category">PACKAGING & DESIGN</p>
+
+                            <p class="project-category">
+                                PACKAGING & DESIGN
+                            </p>
+
                             <h3>Arywarth Food</h3>
+
                             <p>
-                                Makhana packaging design work focused on product presentation
-                                and visual communication.
+                                Makhana packaging design work focused on
+                                product presentation and visual communication.
                             </p>
+
                             <div class="project-tags">
+
                                 <span>Makhana</span>
+
                                 <span>Packaging</span>
+
                                 <span>Graphic Design</span>
+
                             </div>
-                            <a href="#project-details" class="project-link"
-                                data-detail-type="project" data-detail-id="arywarth-food"
+
+                            <a
+                                href="#project-details"
+                                class="project-link"
+                                data-detail-type="project"
+                                data-detail-id="arywarth-food"
                                 aria-haspopup="dialog">
+
                                 View Project Details
+
                             </a>
+
                         </div>
+
                     </article>
 
-                    <!-- Project 3: LAZZLE Kitchen Sink -->
+
+
+                    <!-- PROJECT 3: LAZZLE -->
+
                     <article class="project-card">
+
                         <div class="project-content">
-                            <p class="project-category">PROMOTIONAL DESIGN</p>
-                            <h3>LAZZLE Kitchen Sink</h3>
-                            <p>
-                                A promotional banner designed to present the LAZZLE kitchen
-                                sink range for digital communication.
+
+                            <p class="project-category">
+                                PROMOTIONAL DESIGN
                             </p>
+
+                            <h3>LAZZLE Kitchen Sink</h3>
+
+                            <p>
+                                A promotional banner designed to present
+                                the LAZZLE kitchen sink range for
+                                digital communication.
+                            </p>
+
                             <div class="project-tags">
+
                                 <span>Product Campaign</span>
+
                                 <span>Canva</span>
+
                                 <span>Digital Media</span>
+
                             </div>
-                            <a href="#project-details" class="project-link"
-                                data-detail-type="project" data-detail-id="lazzle"
+
+                            <a
+                                href="#project-details"
+                                class="project-link"
+                                data-detail-type="project"
+                                data-detail-id="lazzle"
                                 aria-haspopup="dialog">
+
                                 View Project Details
+
                             </a>
+
                         </div>
+
                     </article>
+
+
                 </div>
+
             </div>
+
         </section>
 
-        <!-- ================= ABOUT ================= -->
+
+
+        <!-- =====================================================
+             4. ABOUT SECTION
+             ===================================================== -->
+
         <section class="about-section" id="about">
+
             <div class="container">
+
+
                 <div class="section-heading">
-                    <p class="section-label">WHO I AM</p>
-                    <h2>About <span>ADARSH.EXE</span></h2>
+
+                    <p class="section-label">
+                        WHO I AM
+                    </p>
+
+                    <h2>
+                        About <span>ADARSH.EXE</span>
+                    </h2>
+
                 </div>
+
+
 
                 <div class="about-content">
+
+
                     <div class="about-text">
-                        <h3>Curiosity is the beginning of every innovation.</h3>
+
+                        <h3>
+                            Curiosity is the beginning of every innovation.
+                        </h3>
+
                         <p>
-                            I'm Adarsh Tiwari, a multidisciplinary technology explorer with
-                            an interest in programming, artificial intelligence, data science
-                            and creative digital solutions.
+                            I'm Adarsh Tiwari, a multidisciplinary technology
+                            explorer with an interest in programming,
+                            artificial intelligence, data science and
+                            creative digital solutions.
                         </p>
+
                         <p>
-                            My approach is simple: understand the problem, think logically,
-                            learn continuously and build something meaningful.
+                            My approach is simple: understand the problem,
+                            think logically, learn continuously and build
+                            something meaningful.
                         </p>
+
                         <p>
-                            ADARSH.EXE represents my journey of learning, experimenting and
-                            transforming ideas into practical projects.
+                            ADARSH.EXE represents my journey of learning,
+                            experimenting and transforming ideas into
+                            practical projects.
                         </p>
+
                     </div>
+
+
 
                     <div class="about-highlight">
-                        <p class="highlight-label">MY PHILOSOPHY</p>
-                        <h3>Think First.<br>AI Second.</h3>
-                        <p>
-                            Technology should strengthen human creativity and problem-solving,
-                            not replace independent thinking.
+
+                        <p class="highlight-label">
+                            MY PHILOSOPHY
                         </p>
+
+                        <h3>
+                            Think First.<br>
+                            AI Second.
+                        </h3>
+
+                        <p>
+                            Technology should strengthen human creativity
+                            and problem-solving, not replace independent
+                            thinking.
+                        </p>
+
                     </div>
+
+
                 </div>
+
             </div>
+
         </section>
 
-        <!-- ================= CAPABILITIES ================= -->
+
+
+        <!-- =====================================================
+             5. CAPABILITIES SECTION
+             ===================================================== -->
+
         <section class="capabilities-section" id="capabilities">
+
             <div class="container">
+
+
                 <div class="section-heading">
-                    <p class="section-label">WHAT I EXPLORE</p>
-                    <h2>Skills & <span>Capabilities</span></h2>
-                    <p>Technology, creativity and continuous learning come together in my work.</p>
+
+                    <p class="section-label">
+                        WHAT I EXPLORE
+                    </p>
+
+                    <h2>
+                        Skills & <span>Capabilities</span>
+                    </h2>
+
+                    <p>
+                        Technology, creativity and continuous learning
+                        come together in my work.
+                    </p>
+
                 </div>
+
+
 
                 <div class="capabilities-grid">
-                    <article class="capability-card" role="button" tabindex="0"
-                        aria-haspopup="dialog" aria-label="Explore Web Development details"
-                        data-detail-type="capability" data-detail-id="web-development">
+
+
+                    <!-- WEB DEVELOPMENT -->
+
+                    <article
+                        class="capability-card"
+                        role="button"
+                        tabindex="0"
+                        aria-haspopup="dialog"
+                        aria-label="Explore Web Development details"
+                        data-detail-type="capability"
+                        data-detail-id="web-development">
+
                         <h3>Web Development</h3>
+
                         <p>
-                            Building structured and responsive web experiences using HTML
-                            and CSS, while exploring modern development concepts.
+                            Building structured and responsive web
+                            experiences using HTML and CSS, while
+                            exploring modern development concepts.
                         </p>
-                        <span class="capability-card__hint">Explore details</span>
+
+                        <span class="capability-card__hint">
+                            Explore details
+                        </span>
+
                     </article>
 
-                    <article class="capability-card" role="button" tabindex="0"
-                        aria-haspopup="dialog" aria-label="Explore Python Programming details"
-                        data-detail-type="capability" data-detail-id="python-programming">
+
+
+                    <!-- PYTHON PROGRAMMING -->
+
+                    <article
+                        class="capability-card"
+                        role="button"
+                        tabindex="0"
+                        aria-haspopup="dialog"
+                        aria-label="Explore Python Programming details"
+                        data-detail-type="capability"
+                        data-detail-id="python-programming">
+
                         <h3>Python Programming</h3>
+
                         <p>
-                            Exploring programming fundamentals, logical problem-solving
-                            and practical software development with Python.
+                            Exploring programming fundamentals,
+                            logical problem-solving and practical
+                            software development with Python.
                         </p>
-                        <span class="capability-card__hint">Explore details</span>
+
+                        <span class="capability-card__hint">
+                            Explore details
+                        </span>
+
                     </article>
 
-                    <article class="capability-card" role="button" tabindex="0"
-                        aria-haspopup="dialog" aria-label="Explore AI and Machine Learning details"
-                        data-detail-type="capability" data-detail-id="ai-machine-learning">
+
+
+                    <!-- AI AND MACHINE LEARNING -->
+
+                    <article
+                        class="capability-card"
+                        role="button"
+                        tabindex="0"
+                        aria-haspopup="dialog"
+                        aria-label="Explore AI and Machine Learning details"
+                        data-detail-type="capability"
+                        data-detail-id="ai-machine-learning">
+
                         <h3>AI & Machine Learning</h3>
+
                         <p>
-                            Learning artificial intelligence, machine learning concepts
-                            and their practical applications.
+                            Learning artificial intelligence,
+                            machine learning concepts and their
+                            practical applications.
                         </p>
-                        <span class="capability-card__hint">Explore details</span>
+
+                        <span class="capability-card__hint">
+                            Explore details
+                        </span>
+
                     </article>
 
-                    <article class="capability-card" role="button" tabindex="0"
-                        aria-haspopup="dialog" aria-label="Explore Data Science details"
-                        data-detail-type="capability" data-detail-id="data-science">
+
+
+                    <!-- DATA SCIENCE -->
+
+                    <article
+                        class="capability-card"
+                        role="button"
+                        tabindex="0"
+                        aria-haspopup="dialog"
+                        aria-label="Explore Data Science details"
+                        data-detail-type="capability"
+                        data-detail-id="data-science">
+
                         <h3>Data Science</h3>
+
                         <p>
-                            Exploring data analysis, databases, data visualization
-                            and techniques for understanding information.
+                            Exploring data analysis, databases,
+                            data visualization and techniques
+                            for understanding information.
                         </p>
-                        <span class="capability-card__hint">Explore details</span>
+
+                        <span class="capability-card__hint">
+                            Explore details
+                        </span>
+
                     </article>
 
-                    <article class="capability-card" role="button" tabindex="0"
-                        aria-haspopup="dialog" aria-label="Explore Creative Design details"
-                        data-detail-type="capability" data-detail-id="creative-design">
+
+
+                    <!-- CREATIVE DESIGN -->
+
+                    <article
+                        class="capability-card"
+                        role="button"
+                        tabindex="0"
+                        aria-haspopup="dialog"
+                        aria-label="Explore Creative Design details"
+                        data-detail-type="capability"
+                        data-detail-id="creative-design">
+
                         <h3>Creative Design</h3>
+
                         <p>
-                            Exploring visual identity, branding, digital presentation
-                            and creative communication.
+                            Exploring visual identity, branding,
+                            digital presentation and creative
+                            communication.
                         </p>
-                        <span class="capability-card__hint">Explore details</span>
+
+                        <span class="capability-card__hint">
+                            Explore details
+                        </span>
+
                     </article>
 
-                    <article class="capability-card" role="button" tabindex="0"
-                        aria-haspopup="dialog" aria-label="Explore Problem Solving details"
-                        data-detail-type="capability" data-detail-id="problem-solving">
+
+
+                    <!-- PROBLEM SOLVING -->
+
+                    <article
+                        class="capability-card"
+                        role="button"
+                        tabindex="0"
+                        aria-haspopup="dialog"
+                        aria-label="Explore Problem Solving details"
+                        data-detail-type="capability"
+                        data-detail-id="problem-solving">
+
                         <h3>Problem Solving</h3>
+
                         <p>
-                            Breaking complex problems into smaller steps and developing
-                            logical, practical solutions.
+                            Breaking complex problems into smaller
+                            steps and developing logical,
+                            practical solutions.
                         </p>
-                        <span class="capability-card__hint">Explore details</span>
+
+                        <span class="capability-card__hint">
+                            Explore details
+                        </span>
+
                     </article>
+
+
                 </div>
+
             </div>
+
         </section>
 
-        <!-- ================= CONTACT ================= -->
+
+
+        <!-- =====================================================
+             6. CONTACT SECTION
+             LinkedIn button is in subsection 6.1
+             ===================================================== -->
+
         <section class="contact-section" id="contact">
+
             <div class="container">
+
                 <div class="contact-content">
-                    <p class="section-label">HAVE AN IDEA?</p>
-                    <h2>Let's Build Something <span>Meaningful.</span></h2>
+
+
+                    <p class="section-label">
+                        HAVE AN IDEA?
+                    </p>
+
+
+                    <h2>
+                        Let's Build Something
+                        <span>Meaningful.</span>
+                    </h2>
+
+
                     <p>
-                        Have a project idea, collaboration opportunity or just want to connect?
+                        Have a project idea, collaboration opportunity
+                        or just want to connect?
                         Let's start a conversation.
                     </p>
 
+
+
+                    <!-- EMAIL AND WHATSAPP BUTTONS -->
+
                     <div class="hero-actions">
-                        <a href="mailto:adarshsantoshtiwari9@gmail.com?subject=Project%20Inquiry"
-                            class="btn btn-primary">Send Email</a>
-                        <a href="https://wa.me/918602643123?text=Hello%2C%20I%20would%20like%20to%20discuss%20a%20project."
-                            class="btn btn-secondary" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+
+                        <a
+                            href="mailto:adarshsantoshtiwari9@gmail.com?subject=Project%20Inquiry"
+                            class="btn btn-primary">
+
+                            Send Email
+
+                        </a>
+
+
+                        <a
+                            href="https://wa.me/918602643123?text=Hello%2C%20I%20would%20like%20to%20discuss%20a%20project."
+                            class="btn btn-secondary"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            WhatsApp
+
+                        </a>
+
                     </div>
+
+
+
+                    <!-- =================================================
+                         6.1 SOCIAL LINKS
+                         LINKEDIN BUTTON — UPDATE YOUR PROFILE URL HERE
+                         ================================================= -->
 
                     <div class="social-links">
-                        <a href="https://github.com/adarshsantoshtiwari9-code"
-                            target="_blank" rel="noopener noreferrer">GitHub</a>
-                        <a href="https://www.instagram.com/just_adarsh.exe/"
-                            target="_blank" rel="noopener noreferrer">Instagram</a>
+
+
+                        <!-- GITHUB -->
+
+                        <a
+                            href="https://github.com/adarshsantoshtiwari9-code"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            GitHub
+
+                        </a>
+
+
+                        <!-- INSTAGRAM -->
+
+                        <a
+                            href="https://www.instagram.com/just_adarsh.exe/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            Instagram
+
+                        </a>
+
+
+                        <!-- LINKEDIN
+                             Replace https://www.linkedin.com/
+                             with your personal LinkedIn profile URL.
+                        -->
+
+                        <a
+                            href="https://www.linkedin.com/"
+                            class="linkedin-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Visit ADARSH.EXE on LinkedIn">
+
+                            LinkedIn
+
+                        </a>
+
+
                     </div>
+
                 </div>
+
             </div>
+
         </section>
+
+
     </main>
 
-    <!-- ================= FOOTER ================= -->
+
+
+    <!-- =====================================================
+         7. FOOTER
+         ===================================================== -->
+
     <footer class="site-footer">
+
         <div class="container">
-            <p>© <time id="current-year">2026</time> ADARSH.EXE. All rights reserved.</p>
-            <p>Curiosity Beyond Code.</p>
+
+            <p>
+                © <time id="current-year">2026</time>
+                ADARSH.EXE. All rights reserved.
+            </p>
+
+            <p>
+                Curiosity Beyond Code.
+            </p>
+
         </div>
+
     </footer>
 
-    <!-- ================= REUSABLE DETAIL POPUP ================= -->
-    <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-dialog-title">
+
+
+    <!-- =====================================================
+         8. REUSABLE PROJECT / CAPABILITY DETAIL POPUP
+         ===================================================== -->
+
+    <dialog
+        class="detail-dialog"
+        id="detail-dialog"
+        aria-labelledby="detail-dialog-title">
+
+
         <div class="detail-dialog__inner">
+
+
             <div class="detail-dialog__top">
+
                 <div>
-                    <p class="detail-dialog__eyebrow" id="detail-dialog-eyebrow">DETAILS</p>
-                    <h2 class="detail-dialog__title" id="detail-dialog-title">Details</h2>
+
+                    <p
+                        class="detail-dialog__eyebrow"
+                        id="detail-dialog-eyebrow">
+
+                        DETAILS
+
+                    </p>
+
+
+                    <h2
+                        class="detail-dialog__title"
+                        id="detail-dialog-title">
+
+                        Details
+
+                    </h2>
+
                 </div>
-                <button class="detail-dialog__close" id="detail-dialog-close"
-                    type="button" aria-label="Close details">&times;</button>
+
+
+                <button
+                    class="detail-dialog__close"
+                    id="detail-dialog-close"
+                    type="button"
+                    aria-label="Close details">
+
+                    &times;
+
+                </button>
+
             </div>
-            <p class="detail-dialog__summary" id="detail-dialog-summary"></p>
-            <p class="detail-dialog__description" id="detail-dialog-description"></p>
-            <div class="detail-dialog__gallery" id="detail-dialog-gallery" aria-label="Project images"></div>
-            <dl class="detail-dialog__meta" id="detail-dialog-meta"></dl>
-            <div class="detail-dialog__tags" id="detail-dialog-tags"></div>
+
+
+
+            <p
+                class="detail-dialog__summary"
+                id="detail-dialog-summary">
+            </p>
+
+
+            <p
+                class="detail-dialog__description"
+                id="detail-dialog-description">
+            </p>
+
+
+            <div
+                class="detail-dialog__gallery"
+                id="detail-dialog-gallery"
+                aria-label="Project images">
+            </div>
+
+
+            <dl
+                class="detail-dialog__meta"
+                id="detail-dialog-meta">
+            </dl>
+
+
+            <div
+                class="detail-dialog__tags"
+                id="detail-dialog-tags">
+            </div>
+
+
         </div>
+
     </dialog>
 
-    <!-- ================= DETAIL POPUP FUNCTIONALITY ================= -->
+
+
+    <!-- =====================================================
+         9. DETAIL POPUP JAVASCRIPT
+         ===================================================== -->
+
     <script>
+
         (() => {
+
             "use strict";
 
+
+            /* =========================================
+               PROJECT DETAILS
+               ========================================= */
+
             const projectDetails = {
+
+
                 "gyan-kavach": {
+
                     eyebrow: "HACKATHON PROJECT",
+
                     title: "Gyan Kavach",
+
                     images: [
-                        { src: "assets/images/projects/gyan-kavach/cover.jpg", alt: "Gyan Kavach hackathon project preview", caption: "Gyan Kavach — Smart Classroom Project Overview" }
+
+                        {
+                            src: "assets/images/projects/gyan-kavach/cover.jpg",
+
+                            alt: "Gyan Kavach hackathon project preview",
+
+                            caption: "Gyan Kavach — Smart Classroom Project Overview"
+                        }
+
                     ],
-                    summary: "A team-based Smart Education project prepared for Google ELITE Hackathon 2026.",
-                    description: "The project explores digital solutions for students and educational environments. It is marked as in progress here; specific features, technologies and individual contributions should be added when the final implementation is confirmed.",
+
+                    summary:
+                        "A team-based Smart Education project prepared for Google ELITE Hackathon 2026.",
+
+                    description:
+                        "The project explores digital solutions for students and educational environments. It is marked as in progress here; specific features, technologies and individual contributions should be added when the final implementation is confirmed.",
+
                     meta: [
+
                         ["Theme", "Smart Education"],
+
                         ["Event", "Google ELITE Hackathon 2026"],
+
                         ["Project type", "Team-based technology project"],
+
                         ["Status", "In Progress"]
+
                     ],
-                    tags: ["Education", "Technology", "Hackathon"]
+
+                    tags: [
+
+                        "Education",
+
+                        "Technology",
+
+                        "Hackathon"
+
+                    ]
+
                 },
+
+
                 "arywarth-food": {
+
                     eyebrow: "PACKAGING DESIGN",
+
                     title: "Arywarth Food — Makhana Packaging",
+
                     images: [
-                        { src: "assets/images/projects/arywarth-food/cover.jpg", alt: "Arywarth Makhana packaging concept showing plain and roasted variants", caption: "Arywarth — Makhana Packaging Concept" }
+
+                        {
+                            src: "assets/images/projects/arywarth-food/cover.jpg",
+
+                            alt: "Arywarth Makhana packaging concept showing plain and roasted variants",
+
+                            caption: "Arywarth — Makhana Packaging Concept"
+                        }
+
                     ],
-                    summary: "Makhana packaging design work for the Arywarth brand.",
-                    description: "A packaging design concept for plain (raw) and roasted Makhana in 100 g and 250 g variants. The visual explores a premium green, cream and gold identity with product-focused packaging. The image is a design concept board, not a claim that the packaging is in mass production.",
+
+                    summary:
+                        "Makhana packaging design work for the Arywarth brand.",
+
+                    description:
+                        "A packaging design concept for plain (raw) and roasted Makhana in 100 g and 250 g variants. The visual explores a premium green, cream and gold identity with product-focused packaging. The image is a design concept board, not a claim that the packaging is in mass production.",
+
                     meta: [
+
                         ["Client", "Arywarth Food Private Limited"],
+
                         ["Project type", "Packaging / Graphic Design"],
+
                         ["Product", "Plain and Roasted Makhana"],
+
                         ["Design variants", "100 g and 250 g"],
+
                         ["Status", "Completed"]
+
                     ],
-                    tags: ["Makhana", "Packaging", "Visual Design", "Brand Presentation"]
+
+                    tags: [
+
+                        "Makhana",
+
+                        "Packaging",
+
+                        "Visual Design",
+
+                        "Brand Presentation"
+
+                    ]
+
                 },
+
+
                 "lazzle": {
+
                     eyebrow: "PROMOTIONAL DESIGN",
+
                     title: "LAZZLE — Kitchen Sink Banner",
+
                     images: [
-                        { src: "assets/images/projects/lazzle/cover.jpg", alt: "LAZZLE kitchen sink promotional banner", caption: "LAZZLE — Kitchen Sink Promotional Banner" }
+
+                        {
+                            src: "assets/images/projects/lazzle/cover.jpg",
+
+                            alt: "LAZZLE kitchen sink promotional banner",
+
+                            caption: "LAZZLE — Kitchen Sink Promotional Banner"
+                        }
+
                     ],
-                    summary: "A kitchen sink promotional banner designed in Canva for the LAZZLE brand.",
-                    description: "The banner was created for UrbanEdge Sinks LLP to present the LAZZLE kitchen sink range. The original banner artwork can be added to this case study as a project image once it is placed in the website's image folder.",
+
+                    summary:
+                        "A kitchen sink promotional banner designed in Canva for the LAZZLE brand.",
+
+                    description:
+                        "The banner was created for UrbanEdge Sinks LLP to present the LAZZLE kitchen sink range. The original banner artwork can be added to this case study as a project image once it is placed in the website's image folder.",
+
                     meta: [
+
                         ["Brand", "LAZZLE"],
+
                         ["Client", "UrbanEdge Sinks LLP"],
+
                         ["Tool", "Canva"],
+
                         ["Project type", "Promotional Banner / Graphic Design"],
+
                         ["Status", "Completed"]
+
                     ],
-                    tags: ["Kitchen Sinks", "Banner Design", "Canva", "Digital Media"]
+
+                    tags: [
+
+                        "Kitchen Sinks",
+
+                        "Banner Design",
+
+                        "Canva",
+
+                        "Digital Media"
+
+                    ]
+
                 }
+
             };
+
+
+
+            /* =========================================
+               CAPABILITY DETAILS
+               ========================================= */
 
             const capabilityDetails = {
+
+
                 "web-development": {
+
                     eyebrow: "CAPABILITY",
+
                     title: "Web Development",
-                    summary: "Building the structure and visual presentation of websites.",
-                    description: "Current focus includes writing structured HTML, styling pages with CSS and learning how to create responsive, usable web experiences. The ADARSH.EXE portfolio itself is one practical website project.",
-                    meta: [["Current focus", "HTML, CSS and responsive layouts"], ["Approach", "Learn concepts and apply them in projects"]],
-                    tags: ["HTML", "CSS", "Frontend", "Responsive Design"]
+
+                    summary:
+                        "Building the structure and visual presentation of websites.",
+
+                    description:
+                        "Current focus includes writing structured HTML, styling pages with CSS and learning how to create responsive, usable web experiences. The ADARSH.EXE portfolio itself is one practical website project.",
+
+                    meta: [
+
+                        ["Current focus", "HTML, CSS and responsive layouts"],
+
+                        ["Approach", "Learn concepts and apply them in projects"]
+
+                    ],
+
+                    tags: [
+
+                        "HTML",
+
+                        "CSS",
+
+                        "Frontend",
+
+                        "Responsive Design"
+
+                    ]
+
                 },
+
+
                 "python-programming": {
+
                     eyebrow: "CAPABILITY",
+
                     title: "Python Programming",
-                    summary: "Learning programming fundamentals and developing logical solutions with Python.",
-                    description: "The focus is on understanding concepts step by step, practising problem-solving and applying Python to practical tasks rather than relying only on ready-made code.",
-                    meta: [["Current focus", "Python fundamentals and problem-solving"], ["Approach", "Theory followed by practical implementation"]],
-                    tags: ["Python", "Programming Logic", "Practical Learning"]
+
+                    summary:
+                        "Learning programming fundamentals and developing logical solutions with Python.",
+
+                    description:
+                        "The focus is on understanding concepts step by step, practising problem-solving and applying Python to practical tasks rather than relying only on ready-made code.",
+
+                    meta: [
+
+                        ["Current focus", "Python fundamentals and problem-solving"],
+
+                        ["Approach", "Theory followed by practical implementation"]
+
+                    ],
+
+                    tags: [
+
+                        "Python",
+
+                        "Programming Logic",
+
+                        "Practical Learning"
+
+                    ]
+
                 },
+
+
                 "ai-machine-learning": {
+
                     eyebrow: "CAPABILITY",
+
                     title: "AI & Machine Learning",
-                    summary: "Exploring artificial intelligence and machine learning concepts.",
-                    description: "Learning how AI and machine learning work, understanding their underlying ideas and exploring practical applications as knowledge develops.",
-                    meta: [["Current focus", "AI and Machine Learning concepts"], ["Approach", "Build understanding through guided practice"]],
-                    tags: ["Artificial Intelligence", "Machine Learning", "Continuous Learning"]
+
+                    summary:
+                        "Exploring artificial intelligence and machine learning concepts.",
+
+                    description:
+                        "Learning how AI and machine learning work, understanding their underlying ideas and exploring practical applications as knowledge develops.",
+
+                    meta: [
+
+                        ["Current focus", "AI and Machine Learning concepts"],
+
+                        ["Approach", "Build understanding through guided practice"]
+
+                    ],
+
+                    tags: [
+
+                        "Artificial Intelligence",
+
+                        "Machine Learning",
+
+                        "Continuous Learning"
+
+                    ]
+
                 },
+
+
                 "data-science": {
+
                     eyebrow: "CAPABILITY",
+
                     title: "Data Science",
-                    summary: "Exploring how data can be organised, analysed and communicated.",
-                    description: "Areas of exploration include data analysis, databases and data visualisation, with an emphasis on understanding information and drawing meaningful conclusions.",
-                    meta: [["Current focus", "Data analysis, databases and visualisation"], ["Approach", "Understand data before interpreting it"]],
-                    tags: ["Data", "Analysis", "Databases", "Visualisation"]
+
+                    summary:
+                        "Exploring how data can be organised, analysed and communicated.",
+
+                    description:
+                        "Areas of exploration include data analysis, databases and data visualisation, with an emphasis on understanding information and drawing meaningful conclusions.",
+
+                    meta: [
+
+                        ["Current focus", "Data analysis, databases and visualisation"],
+
+                        ["Approach", "Understand data before interpreting it"]
+
+                    ],
+
+                    tags: [
+
+                        "Data",
+
+                        "Analysis",
+
+                        "Databases",
+
+                        "Visualisation"
+
+                    ]
+
                 },
+
+
                 "creative-design": {
+
                     eyebrow: "CAPABILITY",
+
                     title: "Creative Design",
-                    summary: "Creating visual communication for brands, products and digital content.",
-                    description: "This area includes exploring visual identity, layout, branding and promotional design. Canva was used to create the LAZZLE kitchen sink promotional banner.",
-                    meta: [["Current focus", "Branding and promotional design"], ["Tool used in a project", "Canva"]],
-                    tags: ["Visual Identity", "Branding", "Canva", "Digital Design"]
+
+                    summary:
+                        "Creating visual communication for brands, products and digital content.",
+
+                    description:
+                        "This area includes exploring visual identity, layout, branding and promotional design. Canva was used to create the LAZZLE kitchen sink promotional banner.",
+
+                    meta: [
+
+                        ["Current focus", "Branding and promotional design"],
+
+                        ["Tool used in a project", "Canva"]
+
+                    ],
+
+                    tags: [
+
+                        "Visual Identity",
+
+                        "Branding",
+
+                        "Canva",
+
+                        "Digital Design"
+
+                    ]
+
                 },
+
+
                 "problem-solving": {
+
                     eyebrow: "CAPABILITY",
+
                     title: "Problem Solving",
-                    summary: "Breaking a problem into smaller, understandable steps.",
-                    description: "The working approach is to understand the problem, identify inputs and expected outputs, plan the process, create an algorithm and then implement and test the solution.",
-                    meta: [["Current focus", "Logical thinking and structured solutions"], ["Approach", "Analysis → Algorithm → Implementation"]],
-                    tags: ["Logical Thinking", "Algorithms", "Structured Approach"]
+
+                    summary:
+                        "Breaking a problem into smaller, understandable steps.",
+
+                    description:
+                        "The working approach is to understand the problem, identify inputs and expected outputs, plan the process, create an algorithm and then implement and test the solution.",
+
+                    meta: [
+
+                        ["Current focus", "Logical thinking and structured solutions"],
+
+                        ["Approach", "Analysis → Algorithm → Implementation"]
+
+                    ],
+
+                    tags: [
+
+                        "Logical Thinking",
+
+                        "Algorithms",
+
+                        "Structured Approach"
+
+                    ]
+
                 }
+
             };
 
-            const dialog = document.getElementById("detail-dialog");
-            const eyebrow = document.getElementById("detail-dialog-eyebrow");
-            const title = document.getElementById("detail-dialog-title");
-            const summary = document.getElementById("detail-dialog-summary");
-            const description = document.getElementById("detail-dialog-description");
-            const gallery = document.getElementById("detail-dialog-gallery");
-            const meta = document.getElementById("detail-dialog-meta");
-            const tags = document.getElementById("detail-dialog-tags");
-            const closeButton = document.getElementById("detail-dialog-close");
+
+
+            /* =========================================
+               POPUP ELEMENTS
+               ========================================= */
+
+            const dialog =
+                document.getElementById("detail-dialog");
+
+            const eyebrow =
+                document.getElementById("detail-dialog-eyebrow");
+
+            const title =
+                document.getElementById("detail-dialog-title");
+
+            const summary =
+                document.getElementById("detail-dialog-summary");
+
+            const description =
+                document.getElementById("detail-dialog-description");
+
+            const gallery =
+                document.getElementById("detail-dialog-gallery");
+
+            const meta =
+                document.getElementById("detail-dialog-meta");
+
+            const tags =
+                document.getElementById("detail-dialog-tags");
+
+            const closeButton =
+                document.getElementById("detail-dialog-close");
+
+
+
+            /* =========================================
+               OPEN PROJECT / CAPABILITY DETAILS
+               ========================================= */
 
             function openDetails(type, id) {
-                const collection = type === "project" ? projectDetails : capabilityDetails;
+
+                const collection =
+                    type === "project"
+                        ? projectDetails
+                        : capabilityDetails;
+
                 const item = collection[id];
+
                 if (!item || !dialog) return;
 
+
                 eyebrow.textContent = item.eyebrow;
+
                 title.textContent = item.title;
+
                 summary.textContent = item.summary;
+
                 description.textContent = item.description;
+
+
                 gallery.replaceChildren();
+
                 meta.replaceChildren();
+
                 tags.replaceChildren();
 
-                if (Array.isArray(item.images) && item.images.length > 0) {
+
+
+                /* PROJECT IMAGES */
+
+                if (
+                    Array.isArray(item.images) &&
+                    item.images.length > 0
+                ) {
+
                     item.images.forEach((imageInfo) => {
-                        const figure = document.createElement("figure");
-                        const image = document.createElement("img");
+
+                        const figure =
+                            document.createElement("figure");
+
+                        const image =
+                            document.createElement("img");
+
+
                         image.src = imageInfo.src;
-                        image.alt = imageInfo.alt || item.title;
+
+                        image.alt =
+                            imageInfo.alt || item.title;
+
                         image.loading = "lazy";
-                        image.addEventListener("error", () => {
-                            figure.replaceChildren();
-                            const note = document.createElement("p");
-                            note.className = "detail-dialog__image-note";
-                            note.textContent = "Project image not found. Check the image filename and folder path.";
-                            figure.appendChild(note);
-                        }, { once: true });
+
+
+                        image.addEventListener(
+                            "error",
+                            () => {
+
+                                figure.replaceChildren();
+
+                                const note =
+                                    document.createElement("p");
+
+                                note.className =
+                                    "detail-dialog__image-note";
+
+                                note.textContent =
+                                    "Project image not found. Check the image filename and folder path.";
+
+                                figure.appendChild(note);
+
+                            },
+                            { once: true }
+                        );
+
+
                         figure.appendChild(image);
 
+
                         if (imageInfo.caption) {
-                            const caption = document.createElement("figcaption");
-                            caption.textContent = imageInfo.caption;
+
+                            const caption =
+                                document.createElement("figcaption");
+
+                            caption.textContent =
+                                imageInfo.caption;
+
                             figure.appendChild(caption);
+
                         }
+
+
                         gallery.appendChild(figure);
+
                     });
+
                 }
 
-                item.meta.forEach(([label, value]) => {
-                    const wrapper = document.createElement("div");
-                    wrapper.className = "detail-dialog__meta-item";
 
-                    const term = document.createElement("dt");
+
+                /* PROJECT INFORMATION */
+
+                item.meta.forEach(([label, value]) => {
+
+                    const wrapper =
+                        document.createElement("div");
+
+                    wrapper.className =
+                        "detail-dialog__meta-item";
+
+
+                    const term =
+                        document.createElement("dt");
+
                     term.textContent = label;
 
-                    const detail = document.createElement("dd");
+
+                    const detail =
+                        document.createElement("dd");
+
                     detail.textContent = value;
 
+
                     wrapper.append(term, detail);
+
                     meta.appendChild(wrapper);
+
                 });
+
+
+
+                /* PROJECT TAGS */
 
                 item.tags.forEach((tagText) => {
-                    const tag = document.createElement("span");
-                    tag.className = "detail-dialog__tag";
+
+                    const tag =
+                        document.createElement("span");
+
+                    tag.className =
+                        "detail-dialog__tag";
+
                     tag.textContent = tagText;
+
                     tags.appendChild(tag);
+
                 });
 
-                if (!dialog.open) dialog.showModal();
+
+
+                if (!dialog.open) {
+                    dialog.showModal();
+                }
+
             }
 
+
+
+            /* =========================================
+               CLICK EVENTS
+               ========================================= */
+
             document.addEventListener("click", (event) => {
-                const trigger = event.target.closest("[data-detail-type][data-detail-id]");
+
+                const trigger =
+                    event.target.closest(
+                        "[data-detail-type][data-detail-id]"
+                    );
+
                 if (!trigger) return;
 
                 event.preventDefault();
-                openDetails(trigger.dataset.detailType, trigger.dataset.detailId);
+
+
+                openDetails(
+                    trigger.dataset.detailType,
+                    trigger.dataset.detailId
+                );
+
             });
+
+
+
+            /* =========================================
+               KEYBOARD ACCESSIBILITY
+               ========================================= */
 
             document.addEventListener("keydown", (event) => {
-                const card = event.target.closest(
-                    '.capability-card[data-detail-type="capability"][data-detail-id]'
-                );
-                if (!card || (event.key !== "Enter" && event.key !== " ")) return;
+
+                const card =
+                    event.target.closest(
+                        '.capability-card[data-detail-type="capability"][data-detail-id]'
+                    );
+
+
+                if (
+                    !card ||
+                    (event.key !== "Enter" && event.key !== " ")
+                ) {
+                    return;
+                }
+
 
                 event.preventDefault();
-                openDetails(card.dataset.detailType, card.dataset.detailId);
+
+
+                openDetails(
+                    card.dataset.detailType,
+                    card.dataset.detailId
+                );
+
             });
 
-            closeButton.addEventListener("click", () => dialog.close());
+
+
+            /* =========================================
+               CLOSE POPUP
+               ========================================= */
+
+            closeButton.addEventListener("click", () => {
+
+                dialog.close();
+
+            });
+
+
+
+            /* CLOSE ON BACKDROP CLICK */
 
             dialog.addEventListener("click", (event) => {
-                if (event.target === dialog) dialog.close();
+
+                if (event.target === dialog) {
+                    dialog.close();
+                }
+
             });
+
+
         })();
+
     </script>
+
 </body>
 
 </html>
