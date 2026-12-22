@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">SkillProof Skill Passport preview</title>
+<desc id="desc">A Skill Passport preview based on the actual test record for Adarsh Tiwari.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071225"/><stop offset="1" stop-color="#0b1d38"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1684ed"/><stop offset="1" stop-color="#56b6ff"/></linearGradient>
+  <style>.ui{font-family:Inter,Segoe UI,Arial,sans-serif}.white{fill:#f3f7ff}.muted{fill:#95abc6}.blue{fill:#69baff}.label{font-size:13px;font-weight:700;letter-spacing:1.5px}.body{font-size:18px}</style>
+</defs>
+<rect width="1600" height="900" rx="28" fill="url(#bg)"/>
+<rect x="18" y="18" width="1564" height="864" rx="24" fill="none" stroke="#24466e" stroke-width="2"/>
+<rect x="42" y="38" width="1516" height="78" rx="16" fill="#09172b" stroke="#24466e"/>
+<path d="M72 57L94 47L116 57V90L94 103L72 90Z" fill="#0e58bb" stroke="#66b9ff" stroke-width="2"/>
+<text x="94" y="84" text-anchor="middle" class="ui white" font-size="26" font-weight="800">S</text>
+<text x="134" y="82" class="ui white" font-size="28" font-weight="750">SkillProof</text>
+<text x="1520" y="80" text-anchor="end" class="ui blue label">SKILL PASSPORT / STUDENT VIEW</text>
+<text x="72" y="184" class="ui blue label">STUDENT PROFILE</text>
+<text x="72" y="245" class="ui white" font-size="48" font-weight="750">Adarsh Tiwari</text>
+<text x="72" y="283" class="ui muted body">A structured record of skills, competencies and evaluated evidence.</text>
+<rect x="72" y="325" width="330" height="140" rx="18" fill="#102744" stroke="#2564a3"/>
+<text x="102" y="368" class="ui muted" font-size="16">TOTAL SKILLS</text>
+<text x="102" y="428" class="ui white" font-size="48" font-weight="750">18</text>
+<rect x="422" y="325" width="330" height="140" rx="18" fill="#102744" stroke="#23775d"/>
+<text x="452" y="368" class="ui muted" font-size="16">DEMONSTRATED</text>
+<text x="452" y="428" class="ui white" font-size="48" font-weight="750">1</text>
+<rect x="72" y="501" width="680" height="302" rx="18" fill="#0e2038" stroke="#294968"/>
+<text x="106" y="551" class="ui white" font-size="28" font-weight="700">Competency Progress</text>
+<text x="106" y="582" class="ui muted" font-size="15">A demonstrated competency from the saved test record</text>
+<rect x="106" y="612" width="612" height="153" rx="14" fill="#09182c" stroke="#2c5b8a"/>
+<text x="136" y="650" class="ui blue label">PROGRAMMING FUNDAMENTALS</text>
+<text x="136" y="686" class="ui white" font-size="24" font-weight="700">Variables and Data Types</text>
+<rect x="136" y="710" width="544" height="10" rx="5" fill="#1b3553"/>
+<rect x="136" y="710" width="435" height="10" rx="5" fill="url(#accent)"/>
+<text x="136" y="749" class="ui muted" font-size="16">Beginner level · Mastery 80.0% · Evidence count 1</text>
+<!-- Evidence panel -->
+<rect x="784" y="325" width="744" height="478" rx="18" fill="#0e2038" stroke="#294968"/>
+<text x="824" y="378" class="ui white" font-size="28" font-weight="700">Evaluated Evidence</text>
+<text x="824" y="409" class="ui muted" font-size="15">Evidence linked to your demonstrated competency</text>
+<rect x="824" y="446" width="664" height="282" rx="14" fill="#09182c" stroke="#2c5b8a"/>
+<rect x="854" y="476" width="58" height="58" rx="13" fill="#123f6f"/>
+<path d="M871 490h24v29h-24zM876 498h14M876 505h14M876 512h9" stroke="#91caff" stroke-width="2" fill="none"/>
+<text x="932" y="493" class="ui white" font-size="21" font-weight="700">Build a Student Profile Program</text>
+<text x="932" y="520" class="ui muted" font-size="15">Attempt 1 · Submitted 21 Dec 2026</text>
+<rect x="1328" y="477" width="126" height="32" rx="16" fill="#123e32" stroke="#237d5a"/>
+<text x="1391" y="498" text-anchor="middle" class="ui" fill="#93e6bd" font-size="13" font-weight="700">EVALUATED</text>
+<line x1="854" y1="559" x2="1457" y2="559" stroke="#294766"/>
+<text x="854" y="602" class="ui muted" font-size="15">OVERALL SCORE</text>
+<text x="854" y="662" class="ui white" font-size="48" font-weight="750">80.0%</text>
+<text x="854" y="702" class="ui muted" font-size="15">Teacher feedback is stored with this evaluation.</text>
+<rect x="42" y="827" width="1516" height="38" rx="10" fill="#09172b"/>
+<text x="72" y="852" class="ui blue" font-size="13" font-weight="700" letter-spacing="1.2">SKILLPROOF</text>
+<text x="1528" y="852" text-anchor="end" class="ui muted" font-size="13">Illustrative UI preview · Test data snapshot: 21 Dec 2026</text>
+</svg>

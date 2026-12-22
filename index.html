@@ -244,6 +244,21 @@
             font-size: 0.9rem;
             opacity: 0.85;
         }
+
+
+        /* Consistent preview area for every project card */
+        .project-card__preview {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: contain;
+            object-position: center;
+            margin-bottom: 22px;
+            padding: 8px;
+            background: rgba(8, 15, 30, 0.72);
+            border: 1px solid rgba(148, 163, 184, 0.18);
+            border-radius: 10px;
+        }
     </style>
 
 </head>
@@ -283,6 +298,8 @@
                 <a href="#home">Home</a>
 
                 <a href="#work">Projects</a>
+
+                <a href="#experience">Experience</a>
 
                 <a href="#about">About</a>
 
@@ -460,39 +477,43 @@
                 <div class="project-grid">
 
 
-                    <!-- PROJECT 1: GYAN KAVACH -->
+                    <!-- PROJECT 1: SKILLPROOF -->
 
                     <article class="project-card">
+
+                        <img
+                            class="project-card__preview"
+                            src="assets/images/projects/skillproof/cover.svg"
+                            alt="SkillProof student dashboard preview showing the verified test workflow"
+                            loading="lazy"
+                            decoding="async">
 
                         <div class="project-content">
 
                             <p class="project-category">
-                                SMART EDUCATION
+                                SKILL DEVELOPMENT &amp; VERIFICATION
                             </p>
 
-                            <h3>Gyan Kavach</h3>
+                            <h3>SkillProof</h3>
 
                             <p>
-                                A team-based smart education project exploring
-                                digital solutions for students and educational
-                                environments.
+                                An independent skill evidence and verification platform
+                                where students submit project evidence and teachers evaluate
+                                competencies through structured rubrics and feedback.
                             </p>
 
                             <div class="project-tags">
-
-                                <span>Education</span>
-
-                                <span>Technology</span>
-
-                                <span>Hackathon</span>
-
+                                <span>Python</span>
+                                <span>MySQL</span>
+                                <span>Security</span>
+                                <span>EdTech</span>
                             </div>
 
                             <a
                                 href="#project-details"
                                 class="project-link"
                                 data-detail-type="project"
-                                data-detail-id="gyan-kavach"
+                                data-detail-id="skillproof"
                                 aria-haspopup="dialog">
 
                                 View Project Details
@@ -504,10 +525,16 @@
                     </article>
 
 
-
                     <!-- PROJECT 2: ARYWARTH FOOD -->
 
                     <article class="project-card">
+
+                        <img
+                            class="project-card__preview"
+                            src="assets/images/projects/arywarth-food/cover.jpg"
+                            alt="Arywarth Makhana packaging design preview"
+                            loading="lazy"
+                            decoding="async">
 
                         <div class="project-content">
 
@@ -552,6 +579,13 @@
                     <!-- PROJECT 3: LAZZLE -->
 
                     <article class="project-card">
+
+                        <img
+                            class="project-card__preview"
+                            src="assets/images/projects/lazzle/cover.jpg"
+                            alt="LAZZLE kitchen sink promotional banner preview"
+                            loading="lazy"
+                            decoding="async">
 
                         <div class="project-content">
 
@@ -599,6 +633,67 @@
 
         </section>
 
+
+
+        <!-- =====================================================
+             HACKATHON EXPERIENCE
+             ===================================================== -->
+
+        <section class="experience-section" id="experience">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label">PRACTICAL EXPOSURE</p>
+
+                    <h2>Hackathon <span>Experience</span></h2>
+
+                    <p>
+                        Learning through collaboration, technical research and hands-on
+                        problem-solving in a time-bound development environment.
+                    </p>
+
+                </div>
+
+                <article class="experience-card">
+
+                    <div class="experience-card__top">
+                        <div>
+                            <p class="experience-card__eyebrow">GRAND FINALE · 11 DECEMBER 2026</p>
+                            <h3>Google Elite Hackathon 2026</h3>
+                            <p class="experience-card__track">Smart Education Track · Scope Global Skills University (SGSU), Bhopal</p>
+                        </div>
+                        <span class="experience-card__badge">Participant</span>
+                    </div>
+
+                    <p class="experience-card__description">
+                        Participated in the Grand Finale of Google Elite Hackathon 2026,
+                        held on 11 December 2026 at Scope Global Skills University (SGSU),
+                        Bhopal, Madhya Pradesh. The team-based experience provided practical
+                        exposure to application workflows, technical research and collaborative
+                        problem-solving in the Smart Education track.
+                    </p>
+
+                    <div class="experience-card__work">
+                        <h4>Areas of contribution and exploration</h4>
+                        <ul>
+                            <li>Explored application architecture and the structure of an existing codebase.</li>
+                            <li>Researched backend workflow and deployment requirements, including Render hosting.</li>
+                            <li>Contributed to dashboard interface redesign on a shared prototype.</li>
+                        </ul>
+                    </div>
+
+                    <p class="experience-card__note">
+                        Team-based experience. The points above describe my own areas of work
+                        and learning, not sole ownership of the shared application.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
 
 
         <!-- =====================================================
@@ -1133,49 +1228,65 @@
             const projectDetails = {
 
 
-                "gyan-kavach": {
+                "skillproof": {
 
-                    eyebrow: "HACKATHON PROJECT",
+                    eyebrow: "SKILL DEVELOPMENT & VERIFICATION PLATFORM",
 
-                    title: "Gyan Kavach",
+                    title: "SkillProof",
 
                     images: [
 
                         {
-                            src: "assets/images/projects/gyan-kavach/cover.jpg",
+                            src: "assets/images/projects/skillproof/cover.svg",
+                            alt: "SkillProof student overview UI preview using Adarsh Tiwari's verified test data",
+                            caption: "Student Overview — reconstructed UI preview from the tested workflow"
+                        },
 
-                            alt: "Gyan Kavach hackathon project preview",
-
-                            caption: "Gyan Kavach — Smart Classroom Project Overview"
+                        {
+                            src: "assets/images/projects/skillproof/skill-passport.svg",
+                            alt: "SkillProof Skill Passport UI preview using the saved test record",
+                            caption: "Skill Passport — preview based on the saved API test record"
                         }
 
                     ],
 
                     summary:
-                        "A team-based Smart Education project prepared for Google ELITE Hackathon 2026.",
+                        "An independent web application for recording student competencies, submitting project evidence and receiving structured teacher evaluations.",
 
                     description:
-                        "The project explores digital solutions for students and educational environments. It is marked as in progress here; specific features, technologies and individual contributions should be added when the final implementation is confirmed.",
+                        "SkillProof connects teacher-created challenges with student evidence submissions and rubric-based evaluation. Students can submit a GitHub repository, an optional demo URL, a project explanation and a learning reflection. Teachers and administrators can review submissions, score rubric criteria and provide written feedback. Evaluations update the student's Skill Passport, including competency status, mastery score and evidence count. The gallery images are carefully reconstructed portfolio UI previews based on implemented screens and verified test data; they are not raw browser screenshots. Final regression testing is still in progress.",
 
                     meta: [
 
-                        ["Theme", "Smart Education"],
+                        ["Project type", "Independent web application"],
 
-                        ["Event", "Google ELITE Hackathon 2026"],
+                        ["Role", "Individual project development"],
 
-                        ["Project type", "Team-based technology project"],
+                        ["Core workflow", "Challenges → Evidence → Evaluation → Skill Passport"],
 
-                        ["Status", "In Progress"]
+                        ["Technology", "Python 3.14, MySQL, HTML5, CSS3, JavaScript"],
+
+                        ["Security", "PBKDF2-HMAC-SHA256, CSRF protection and security headers"],
+
+                        ["Status", "Development and final testing in progress"]
 
                     ],
 
                     tags: [
 
-                        "Education",
+                        "Python",
 
-                        "Technology",
+                        "MySQL",
 
-                        "Hackathon"
+                        "HTML5",
+
+                        "CSS3",
+
+                        "JavaScript",
+
+                        "Authentication",
+
+                        "Application Security"
 
                     ]
 
@@ -1551,16 +1662,20 @@
 
                 const item = collection[id];
 
-                if (!item || !dialog) return;
+                if (!item) {
+                    console.error("ADARSH.EXE: No details found for", type, id);
+                    return;
+                }
 
+                if (!dialog || !eyebrow || !title || !summary || !description || !gallery || !meta || !tags) {
+                    console.error("ADARSH.EXE: One or more project-details popup elements are missing.");
+                    return;
+                }
 
-                eyebrow.textContent = item.eyebrow;
-
-                title.textContent = item.title;
-
-                summary.textContent = item.summary;
-
-                description.textContent = item.description;
+                eyebrow.textContent = item.eyebrow || "PROJECT DETAILS";
+                title.textContent = item.title || "Project Details";
+                summary.textContent = item.summary || "";
+                description.textContent = item.description || "";
 
 
                 gallery.replaceChildren();
@@ -1691,7 +1806,17 @@
 
 
                 if (!dialog.open) {
-                    dialog.showModal();
+                    // Use the native modal API where available, with an open-attribute fallback.
+                    if (typeof dialog.showModal === "function") {
+                        try {
+                            dialog.showModal();
+                        } catch (error) {
+                            console.warn("ADARSH.EXE: showModal() failed; using the open fallback.", error);
+                            dialog.setAttribute("open", "");
+                        }
+                    } else {
+                        dialog.setAttribute("open", "");
+                    }
                 }
 
             }
@@ -1699,27 +1824,24 @@
 
 
             /* =========================================
-               CLICK EVENTS
+               PROJECT / CAPABILITY DETAIL TRIGGERS
+               Bind directly to each trigger. This avoids relying on
+               document-level event delegation and makes every link/card
+               open its matching detail popup consistently.
                ========================================= */
 
-            document.addEventListener("click", (event) => {
+            document
+                .querySelectorAll("[data-detail-type][data-detail-id]")
+                .forEach((trigger) => {
+                    trigger.addEventListener("click", (event) => {
+                        event.preventDefault();
 
-                const trigger =
-                    event.target.closest(
-                        "[data-detail-type][data-detail-id]"
-                    );
+                        const type = trigger.getAttribute("data-detail-type");
+                        const id = trigger.getAttribute("data-detail-id");
 
-                if (!trigger) return;
-
-                event.preventDefault();
-
-
-                openDetails(
-                    trigger.dataset.detailType,
-                    trigger.dataset.detailId
-                );
-
-            });
+                        openDetails(type, id);
+                    });
+                });
 
 
 
@@ -1759,23 +1881,30 @@
                CLOSE POPUP
                ========================================= */
 
-            closeButton.addEventListener("click", () => {
-
-                dialog.close();
-
-            });
-
+            if (closeButton && dialog) {
+                closeButton.addEventListener("click", () => {
+                    if (typeof dialog.close === "function") {
+                        dialog.close();
+                    } else {
+                        dialog.removeAttribute("open");
+                    }
+                });
+            }
 
 
             /* CLOSE ON BACKDROP CLICK */
 
-            dialog.addEventListener("click", (event) => {
-
-                if (event.target === dialog) {
-                    dialog.close();
-                }
-
-            });
+            if (dialog) {
+                dialog.addEventListener("click", (event) => {
+                    if (event.target === dialog) {
+                        if (typeof dialog.close === "function") {
+                            dialog.close();
+                        } else {
+                            dialog.removeAttribute("open");
+                        }
+                    }
+                });
+            }
 
 
         })();

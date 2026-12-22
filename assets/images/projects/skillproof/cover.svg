@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">SkillProof student dashboard preview</title>
+<desc id="desc">A portfolio dashboard preview using verified SkillProof test data for Adarsh Tiwari.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071225"/><stop offset="1" stop-color="#0a1c36"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1264d8"/><stop offset="1" stop-color="#0b3a82"/></linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#112744"/><stop offset="1" stop-color="#0d1d34"/></linearGradient>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>
+    .ui{font-family:Inter,Segoe UI,Arial,sans-serif}.muted{fill:#96abc7}.white{fill:#f4f8ff}.blueText{fill:#63b5ff}.small{font-size:15px}.tiny{font-size:12px}.label{font-size:13px;font-weight:700;letter-spacing:1.5px}.metric{font-size:42px;font-weight:750}.heading{font-size:29px;font-weight:700}.body{font-size:17px}.stroke{stroke:#284263;stroke-width:1}
+  </style>
+</defs>
+<rect width="1600" height="900" rx="28" fill="url(#bg)"/>
+<circle cx="1390" cy="80" r="230" fill="#087cff" opacity=".08" filter="url(#glow)"/>
+<rect x="18" y="18" width="1564" height="864" rx="24" fill="none" stroke="#23466e" stroke-width="2"/>
+<!-- Header -->
+<rect x="34" y="34" width="1532" height="76" rx="16" fill="#09172b" stroke="#203c5d"/>
+<path d="M63 52 L86 42 L109 52 L109 83 L86 96 L63 83 Z" fill="#0e58bb" stroke="#55b0ff" stroke-width="2"/>
+<text x="86" y="78" text-anchor="middle" class="ui white" font-size="28" font-weight="800">S</text>
+<text x="126" y="72" class="ui white" font-size="28" font-weight="750">SkillProof</text>
+<text x="128" y="91" class="ui muted tiny">VERIFY SKILLS. SHOWCASE POTENTIAL.</text>
+<rect x="1265" y="52" width="138" height="34" rx="17" fill="#103d2d" stroke="#247b55"/>
+<circle cx="1286" cy="69" r="5" fill="#4ade80"/>
+<text x="1300" y="74" class="ui" fill="#a5f3c7" font-size="13" font-weight="700">STUDENT</text>
+<circle cx="1440" cy="72" r="20" fill="#173a63" stroke="#4c98df"/>
+<text x="1440" y="78" text-anchor="middle" class="ui white" font-size="16" font-weight="700">AT</text>
+<text x="1470" y="68" class="ui white" font-size="14" font-weight="700">Adarsh Tiwari</text>
+<text x="1470" y="86" class="ui muted tiny">Student account</text>
+<!-- Sidebar -->
+<rect x="34" y="126" width="254" height="650" rx="16" fill="#081629" stroke="#203c5d"/>
+<text x="62" y="169" class="ui muted label">WORKSPACE</text>
+<rect x="49" y="190" width="224" height="52" rx="10" fill="url(#blue)"/>
+<text x="75" y="222" class="ui white body" font-weight="700">Overview</text>
+<text x="75" y="280" class="ui muted body">Challenges</text>
+<text x="75" y="338" class="ui muted body">Submissions</text>
+<text x="75" y="396" class="ui muted body">Skill Passport</text>
+<g stroke="#7192ba" stroke-width="2" fill="none" opacity=".9">
+  <rect x="59" y="204" width="12" height="12" rx="2"/><path d="M59 209h12M65 204v12"/>
+  <path d="M60 265h13l-2 15H62zM63 260h7"/>
+  <path d="M59 326h14v12H59zM63 321h6"/>
+  <circle cx="66" cy="388" r="7"/><path d="M54 406q12-16 24 0"/>
+</g>
+<line x1="54" y1="702" x2="266" y2="702" stroke="#203c5d"/>
+<text x="75" y="741" class="ui" fill="#ff8585" font-size="16">Sign out</text>
+<!-- Main area -->
+<text x="326" y="169" class="ui blueText label">STUDENT WORKSPACE / PORTFOLIO PREVIEW</text>
+<text x="326" y="216" class="ui white" font-size="36" font-weight="750">Overview</text>
+<text x="326" y="247" class="ui muted body">Your submissions, evaluations and demonstrated competencies at a glance.</text>
+<!-- Metrics -->
+<g>
+  <rect x="326" y="278" width="290" height="154" rx="16" fill="url(#card)" stroke="#1d5eaa"/>
+  <text x="350" y="317" class="ui muted small">TOTAL SUBMISSIONS</text>
+  <text x="350" y="380" class="ui white metric">1</text>
+  <text x="350" y="407" class="ui" fill="#7fb8f4" font-size="14">Submitted projects</text>
+  <rect x="635" y="278" width="290" height="154" rx="16" fill="url(#card)" stroke="#1f8266"/>
+  <text x="659" y="317" class="ui muted small">EVALUATED SUBMISSIONS</text>
+  <text x="659" y="380" class="ui white metric">1</text>
+  <text x="659" y="407" class="ui" fill="#78dfba" font-size="14">Teacher evaluated</text>
+  <rect x="944" y="278" width="290" height="154" rx="16" fill="url(#card)" stroke="#7658b9"/>
+  <text x="968" y="317" class="ui muted small">AVERAGE SCORE</text>
+  <text x="968" y="380" class="ui white metric">80.0%</text>
+  <text x="968" y="407" class="ui" fill="#c0a4ff" font-size="14">Evaluation result</text>
+  <rect x="1253" y="278" width="290" height="154" rx="16" fill="url(#card)" stroke="#a8792f"/>
+  <text x="1277" y="317" class="ui muted small">DEMONSTRATED COMPETENCIES</text>
+  <text x="1277" y="380" class="ui white metric">1</text>
+  <text x="1277" y="407" class="ui" fill="#f4c56b" font-size="14">Based on evaluated evidence</text>
+</g>
+<!-- Activity Panel -->
+<rect x="326" y="458" width="1217" height="276" rx="16" fill="url(#card)" stroke="#294766"/>
+<text x="356" y="503" class="ui white heading">Recent Activity</text>
+<text x="356" y="530" class="ui muted small">Latest work submitted for evaluation</text>
+<line x1="356" y1="552" x2="1510" y2="552" stroke="#2a4667"/>
+<rect x="356" y="576" width="50" height="50" rx="12" fill="#123f6f"/>
+<path d="M370 589h22v25h-22zM375 596h12M375 602h12M375 608h8" stroke="#8bc7ff" stroke-width="2" fill="none"/>
+<text x="426" y="594" class="ui white" font-size="18" font-weight="700">Build a Student Profile Program</text>
+<text x="426" y="620" class="ui muted small">Submitted 21 Dec 2026 · Attempt 1</text>
+<rect x="920" y="586" width="132" height="32" rx="16" fill="#123e32" stroke="#237d5a"/>
+<text x="986" y="607" text-anchor="middle" class="ui" fill="#93e6bd" font-size="13" font-weight="700">EVALUATED</text>
+<line x1="356" y1="649" x2="1510" y2="649" stroke="#2a4667"/>
+<text x="356" y="691" class="ui muted small">View your full submission history in the Submissions section.</text>
+<!-- Overview screen footer note -->
+<text x="1125" y="706" class="ui muted small">Skill Passport provides the detailed competency record.</text>
+<rect x="34" y="798" width="1532" height="64" rx="14" fill="#09172b" stroke="#203c5d"/>
+<text x="64" y="835" class="ui blueText label">TECH STACK</text>
+<text x="272" y="836" class="ui white body" font-weight="650">Python 3.14</text>
+<circle cx="438" cy="831" r="3" fill="#4fa8ff"/>
+<text x="459" y="836" class="ui white body" font-weight="650">MySQL</text>
+<circle cx="569" cy="831" r="3" fill="#4fa8ff"/>
+<text x="590" y="836" class="ui white body" font-weight="650">HTML5 · CSS3 · JavaScript</text>
+<circle cx="872" cy="831" r="3" fill="#4fa8ff"/>
+<text x="893" y="836" class="ui white body" font-weight="650">Git &amp; GitHub</text>
+<text x="1536" y="835" text-anchor="end" class="ui muted tiny">Illustrative UI preview · Test data snapshot</text>
+</svg>
