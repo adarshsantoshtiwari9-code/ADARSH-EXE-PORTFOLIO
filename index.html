@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,318 +5,80 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>ADARSH.EXE — Websites &amp; Digital Experiences, Built for Business</title>
     <meta name="description"
-        content="ADARSH.EXE — Adarsh Tiwari's technology and creative portfolio, featuring web development, Python, AI, data science and design projects.">
+        content="ADARSH.EXE is the independent digital solutions brand of Adarsh Tiwari (BCA Student). Business websites, portfolios, landing pages, restaurant menu sites, and QR digital profiles.">
+    <meta name="author" content="Adarsh Tiwari — ADARSH.EXE">
+    <meta name="theme-color" content="#050b16">
+    <meta name="robots" content="index, follow">
 
-    <meta name="author" content="Adarsh Tiwari">
-    <meta name="theme-color" content="#080f1e">
+    <!-- Open Graph / Social Sharing Metadata
+         Note: Convert og:image and add <link rel="canonical"> with the full
+         https:// URL once the production portfolio URL is verified. -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ADARSH.EXE">
+    <meta property="og:title" content="ADARSH.EXE — Websites &amp; Digital Experiences, Built for Business">
+    <meta property="og:description"
+        content="Professional websites, portfolios, landing pages, restaurant menu sites, and QR-based digital profile solutions by Adarsh Tiwari.">
+    <meta property="og:image" content="assets/images/adarsh-exe-logo.jpg">
+    <meta property="og:image:alt" content="ADARSH.EXE brand logo — futuristic electric blue and silver emblem">
 
-    <title>ADARSH.EXE | Curiosity Beyond Code</title>
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ADARSH.EXE — Websites &amp; Digital Experiences, Built for Business">
+    <meta name="twitter:description"
+        content="Independent web development and digital solutions by Adarsh Tiwari. Explore live products and start a project.">
+    <meta name="twitter:image" content="assets/images/adarsh-exe-logo.jpg">
 
-    <!-- MAIN STYLESHEET -->
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/images/adarsh-exe-logo.jpg">
+
+    <!-- Typography (with clean system fallbacks) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="assets/css/style.css">
 
-    <!-- MAIN JAVASCRIPT -->
+    <!-- Main JavaScript -->
     <script src="assets/js/script.js" defer></script>
-
-
-    <!-- ================= DETAIL POPUP STYLES ================= -->
-
-    <style>
-        .detail-dialog {
-            width: min(760px, calc(100% - 32px));
-            max-width: 760px;
-            max-height: min(82vh, 760px);
-            margin: auto;
-            padding: 0;
-            overflow: auto;
-            color: #edf6ff;
-            background: #0b1730;
-            border: 1px solid rgba(56, 189, 248, 0.42);
-            border-radius: 18px;
-            box-shadow: 0 24px 80px rgba(0, 0, 0, 0.5);
-        }
-
-        .detail-dialog::backdrop {
-            background: rgba(2, 8, 20, 0.78);
-            backdrop-filter: blur(6px);
-        }
-
-        .detail-dialog__inner {
-            padding: clamp(22px, 4vw, 34px);
-        }
-
-        .detail-dialog__top {
-            display: flex;
-            align-items: flex-start;
-            justify-content: space-between;
-            gap: 18px;
-            margin-bottom: 20px;
-        }
-
-        .detail-dialog__eyebrow {
-            margin: 0 0 9px;
-            color: #38bdf8;
-            font-size: 0.75rem;
-            font-weight: 800;
-            letter-spacing: 0.14em;
-            text-transform: uppercase;
-        }
-
-        .detail-dialog__title {
-            margin: 0;
-            color: #f8fbff;
-            font-size: clamp(1.55rem, 4vw, 2.2rem);
-            line-height: 1.2;
-        }
-
-        .detail-dialog__close {
-            display: inline-grid;
-            flex: 0 0 40px;
-            width: 40px;
-            height: 40px;
-            place-items: center;
-            padding: 0;
-            color: #eaf6ff;
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.16);
-            border-radius: 50%;
-            font-size: 1.5rem;
-            line-height: 1;
-            cursor: pointer;
-        }
-
-        .detail-dialog__close:hover,
-        .detail-dialog__close:focus-visible {
-            color: #071426;
-            background: #38bdf8;
-            outline: none;
-        }
-
-        .detail-dialog__summary {
-            margin: 0 0 14px;
-            color: #d7e6f7;
-            font-size: 1.02rem;
-            line-height: 1.75;
-        }
-
-        .detail-dialog__description {
-            margin: 0 0 22px;
-            color: #b8c9dd;
-            line-height: 1.75;
-        }
-
-        .detail-dialog__meta {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 12px;
-            margin: 0 0 22px;
-        }
-
-        .detail-dialog__meta-item {
-            min-width: 0;
-            padding: 14px;
-            background: rgba(44, 98, 166, 0.18);
-            border: 1px solid rgba(125, 180, 235, 0.16);
-            border-radius: 12px;
-        }
-
-        .detail-dialog__meta-item dt {
-            margin-bottom: 6px;
-            color: #7dd3fc;
-            font-size: 0.72rem;
-            font-weight: 800;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-        }
-
-        .detail-dialog__meta-item dd {
-            margin: 0;
-            color: #f1f7ff;
-            line-height: 1.5;
-            overflow-wrap: anywhere;
-        }
-
-        .detail-dialog__tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-
-        .detail-dialog__tag {
-            display: inline-flex;
-            padding: 7px 11px;
-            color: #c9f1ff;
-            background: rgba(14, 165, 233, 0.15);
-            border: 1px solid rgba(56, 189, 248, 0.2);
-            border-radius: 999px;
-            font-size: 0.8rem;
-        }
-
-        .capability-card[role="button"] {
-            cursor: pointer;
-        }
-
-        .capability-card[role="button"]:focus-visible {
-            outline: 2px solid #38bdf8;
-            outline-offset: 4px;
-        }
-
-        .capability-card__hint {
-            display: inline-block;
-            margin-top: 10px;
-            color: #7dd3fc;
-            font-size: 0.78rem;
-            font-weight: 700;
-        }
-
-        @media (max-width: 560px) {
-            .detail-dialog__meta {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        @media (prefers-reduced-motion: no-preference) {
-            .detail-dialog[open] {
-                animation: detail-dialog-in 160ms ease-out;
-            }
-
-            @keyframes detail-dialog-in {
-                from {
-                    opacity: 0;
-                    transform: translateY(8px) scale(0.99);
-                }
-
-                to {
-                    opacity: 1;
-                    transform: translateY(0) scale(1);
-                }
-            }
-        }
-    </style>
-
-
-    <!-- ================= PROJECT GALLERY STYLES ================= -->
-
-    <style>
-        .detail-dialog__gallery {
-            display: grid;
-            grid-template-columns: repeat(
-                auto-fit,
-                minmax(min(100%, 220px), 1fr)
-            );
-            gap: 14px;
-            margin: 18px 0;
-        }
-
-        .detail-dialog__gallery:empty {
-            display: none;
-        }
-
-        .detail-dialog__gallery figure {
-            margin: 0;
-            min-width: 0;
-        }
-
-        .detail-dialog__gallery img {
-            display: block;
-            width: 100%;
-            max-height: 460px;
-            object-fit: contain;
-            background: rgba(8, 15, 30, 0.55);
-            border: 1px solid rgba(148, 163, 184, 0.25);
-            border-radius: 12px;
-        }
-
-        .detail-dialog__gallery figcaption {
-            margin-top: 7px;
-            color: inherit;
-            font-size: 0.85rem;
-            opacity: 0.8;
-        }
-
-        .detail-dialog__image-note {
-            margin: 12px 0;
-            padding: 12px 14px;
-            border: 1px dashed rgba(148, 163, 184, 0.45);
-            border-radius: 10px;
-            font-size: 0.9rem;
-            opacity: 0.85;
-        }
-
-
-        /* Consistent preview area for every project card */
-        .project-card__preview {
-            display: block;
-            width: 100%;
-            aspect-ratio: 16 / 9;
-            object-fit: contain;
-            object-position: center;
-            margin-bottom: 22px;
-            padding: 8px;
-            background: rgba(8, 15, 30, 0.72);
-            border: 1px solid rgba(148, 163, 184, 0.18);
-            border-radius: 10px;
-        }
-    </style>
-
 </head>
 
-
 <body>
+    <!-- Skip Link for Accessibility -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
+    <!-- Ambient Technical Grid Backdrop -->
+    <div class="site-backdrop" aria-hidden="true"></div>
 
     <!-- =====================================================
-         1. HEADER
-         Logo LEFT | Navigation CENTER | Let's Talk RIGHT
+         HEADER / NAVIGATION
          ===================================================== -->
-
-    <header class="site-header">
-
+    <header class="site-header" id="site-header">
         <div class="container navigation">
-
-
-            <!-- BRAND LOGO -->
-
             <a href="#home" class="brand" aria-label="ADARSH.EXE Home">
-
-                <img
-                    src="assets/images/adarsh-exe-logo.jpg"
-                    alt="ADARSH.EXE Logo">
-
+                <span class="brand__mark" aria-hidden="true">
+                    <img src="assets/images/favicon.svg" alt="" width="34" height="34">
+                </span>
+                <span class="brand__text">ADARSH<span class="brand__accent">.EXE</span></span>
             </a>
 
-
-            <!-- MAIN NAVIGATION -->
-
-            <nav
-                class="navigation-links"
-                id="primary-navigation"
-                aria-label="Main navigation">
-
-                <a href="#home">Home</a>
-
-                <a href="#work">Projects</a>
-
-                <a href="#experience">Experience</a>
-
+            <nav class="navigation-links" id="primary-navigation" aria-label="Main navigation">
+                <a href="#home" class="active">Home</a>
+                <a href="#services">Services</a>
+                <a href="#projects">Projects</a>
+                <a href="#process">Process</a>
                 <a href="#about">About</a>
-
-                <a href="#capabilities">Capabilities</a>
-
-                <a href="#contact">Contact</a>
-
+                <a href="#skills">Skills</a>
+                <a href="#contact" class="navigation-links__mobile-cta">Start a Project</a>
             </nav>
 
-
-            <!-- HEADER CONTACT BUTTON -->
-
-            <a href="#contact" class="navigation-contact">
-                Let's Talk
+            <a href="#contact" class="btn btn-primary btn-sm navigation-contact">
+                Start a Project
             </a>
-
-
-            <!-- MOBILE MENU BUTTON -->
 
             <button
                 class="menu-toggle"
@@ -325,1592 +86,1127 @@
                 aria-label="Toggle navigation menu"
                 aria-controls="primary-navigation"
                 aria-expanded="false">
-
                 <span></span>
                 <span></span>
                 <span></span>
-
             </button>
-
         </div>
-
     </header>
 
-
-
-    <main>
-
+    <main id="main-content">
 
         <!-- =====================================================
-             2. HOME / HERO SECTION
+             1. HOME / HERO SECTION
              ===================================================== -->
-
         <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-text" data-reveal>
+                    <p class="eyebrow">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        ADARSH.EXE &middot; Independent Digital Solutions
+                    </p>
 
-            <div class="container hero-content">
-
-
-                <!-- MAIN INTRODUCTION -->
-
-                <div class="hero-text">
-
-
-                    <!-- H1: WELCOME -->
-
-                    <h1 class="hero-label">
-                        WELCOME TO ADARSH.EXE
+                    <h1 class="hero-title">
+                        Websites &amp; Digital Experiences,
+                        <span>Built for Business.</span>
                     </h1>
 
-
-                    <!-- H2: BRAND TAGLINE -->
-
-                    <h2 class="hero-title">
-                        Curiosity Beyond
-                        <span>Code.</span>
-                    </h2>
-
-
-                    <!-- INTRODUCTION DESCRIPTION -->
-
                     <p class="hero-description">
-
-                        I'm Adarsh Tiwari — a multidisciplinary technology
-                        explorer passionate about programming, creative
-                        design and building meaningful digital experiences.
-
-                        This is my digital space to explore ideas, showcase
-                        projects, experiment with technology and turn
-                        curiosity into something real.
-
+                        I'm <strong>Adarsh Tiwari</strong>, a BCA student and independent web developer
+                        building clean, responsive, practical websites for businesses, creators,
+                        restaurants, and personal brands — turning ideas into clear digital platforms
+                        that work smoothly across every device.
                     </p>
-
-
-                    <!-- HERO BUTTONS -->
 
                     <div class="hero-actions">
-
-                        <a href="#work" class="btn btn-primary">
-                            Explore My Work
+                        <a href="#contact" class="btn btn-primary btn-lg">
+                            Start a Project
+                            <span aria-hidden="true">&rarr;</span>
                         </a>
-
-                        <a href="#contact" class="btn btn-secondary">
-                            Let's Connect
+                        <a href="#projects" class="btn btn-secondary btn-lg">
+                            Explore Projects
                         </a>
-
                     </div>
 
+                    <dl class="hero-highlights" aria-label="Brand snapshot">
+                        <div>
+                            <dt>Live Product</dt>
+                            <dd>SmartConnect QR</dd>
+                        </div>
+                        <div>
+                            <dt>Core Focus</dt>
+                            <dd>Websites &amp; Digital Profiles</dd>
+                        </div>
+                        <div>
+                            <dt>Approach</dt>
+                            <dd>Clean, Responsive &amp; Honest</dd>
+                        </div>
+                    </dl>
                 </div>
 
-
-
-                <!-- BRAND INTRODUCTION CARD -->
-
-                <div class="hero-visual">
-
-                    <div class="hero-card">
-
-                        <p class="hero-card-label">
-                            THINK • CREATE • EXECUTE
-                        </p>
-
-                        <h2>
-                            Explore.<br>
-                            Learn.<br>
-                            <span>Build.</span>
-                        </h2>
-
-                        <p>
-                            A digital space for ideas, creativity,
-                            technology and continuous learning.
-                        </p>
-
-                        <div class="hero-tags">
-
-                            <span>Technology</span>
-
-                            <span>Programming</span>
-
-                            <span>Creative Design</span>
-
-                            <span>AI & Data Science</span>
-
+                <!-- Right Technical Visual Card -->
+                <div class="hero-visual" data-reveal>
+                    <div class="hero-panel">
+                        <div class="hero-panel__header">
+                            <span class="hero-panel__label">ADARSH.EXE // SYSTEM PROFILE</span>
+                            <span class="pill pill-live">Live Ready</span>
                         </div>
 
+                        <div class="hero-panel__logo-wrap">
+                            <img
+                                src="assets/images/adarsh-exe-logo.jpg"
+                                alt="ADARSH.EXE electric blue and metallic silver logo"
+                                width="1536"
+                                height="1024"
+                                class="hero-panel__logo">
+                        </div>
+
+                        <div class="hero-panel__featured">
+                            <p class="hero-panel__sub">FEATURED LIVE PRODUCT</p>
+                            <div class="hero-panel__product-row">
+                                <div>
+                                    <h3>SmartConnect QR</h3>
+                                    <p>One Scan. Multiple Connections.</p>
+                                </div>
+                                <a
+                                    href="https://smartconnect-qr.onrender.com"
+                                    class="btn btn-outline btn-xs"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                    Visit Live &#8599;
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="hero-panel__footer">
+                            <span class="tech-chip">HTML5</span>
+                            <span class="tech-chip">CSS3</span>
+                            <span class="tech-chip">JavaScript</span>
+                            <span class="tech-chip">Responsive UI</span>
+                        </div>
                     </div>
-
                 </div>
-
             </div>
-
         </section>
 
-
-
         <!-- =====================================================
-             3. PROJECTS / WORK SECTION
+             2. SERVICES SECTION
              ===================================================== -->
-
-        <section class="work-section" id="work">
-
+        <section class="section section-alt" id="services">
             <div class="container">
-
-
-                <div class="section-heading">
-
-                    <p class="section-label">
-                        SELECTED WORK
-                    </p>
-
-                    <h2>
-                        Projects & <span>Experiments</span>
-                    </h2>
-
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow">SERVICES</p>
+                    <h2>Digital Solutions Built for <span>Real Needs</span></h2>
                     <p>
-                        A collection of ideas, creative experiments
-                        and technology projects.
+                        Practical, honest website and digital profile services tailored to your goals.
+                        No hidden pricing templates — request a tailored quote based on your scope.
                     </p>
-
                 </div>
 
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <article class="service-card" data-reveal>
+                        <div class="service-card__top">
+                            <span class="service-card__num" aria-hidden="true">01</span>
+                            <span class="pill">Quote Based</span>
+                        </div>
+                        <h3>Business Website Development</h3>
+                        <p class="service-card__lead">
+                            A modern, mobile-friendly website that presents your services, credibility,
+                            and contact channels clearly.
+                        </p>
+                        <dl class="service-card__details">
+                            <div>
+                                <dt>Problem Solved</dt>
+                                <dd>Replaces scattered social-only presence with one trustworthy online hub.</dd>
+                            </div>
+                            <div>
+                                <dt>Who Needs It</dt>
+                                <dd>Small businesses, local service providers, startups, and independent brands.</dd>
+                            </div>
+                            <div>
+                                <dt>What You Receive</dt>
+                                <dd>Responsive multi-section site, clear CTAs, SEO basics, and clean handoff.</dd>
+                            </div>
+                        </dl>
+                        <button type="button" class="btn btn-outline service-quote-btn" data-service-category="Business Website">
+                            Request a Quote &rarr;
+                        </button>
+                    </article>
 
+                    <!-- Service 2 -->
+                    <article class="service-card" data-reveal>
+                        <div class="service-card__top">
+                            <span class="service-card__num" aria-hidden="true">02</span>
+                            <span class="pill">Quote Based</span>
+                        </div>
+                        <h3>Personal Portfolio Development</h3>
+                        <p class="service-card__lead">
+                            A structured portfolio that highlights your work, background, and contact details
+                            with a distinct personal identity.
+                        </p>
+                        <dl class="service-card__details">
+                            <div>
+                                <dt>Problem Solved</dt>
+                                <dd>Turns plain resumes into an interactive showcase that stands out.</dd>
+                            </div>
+                            <div>
+                                <dt>Who Needs It</dt>
+                                <dd>Students, freelancers, designers, developers, and job seekers.</dd>
+                            </div>
+                            <div>
+                                <dt>What You Receive</dt>
+                                <dd>Custom layout, project detail views, mobile optimization, and social links.</dd>
+                            </div>
+                        </dl>
+                        <button type="button" class="btn btn-outline service-quote-btn" data-service-category="Personal Portfolio">
+                            Request a Quote &rarr;
+                        </button>
+                    </article>
 
-                <div class="project-grid">
+                    <!-- Service 3 -->
+                    <article class="service-card" data-reveal>
+                        <div class="service-card__top">
+                            <span class="service-card__num" aria-hidden="true">03</span>
+                            <span class="pill">Quote Based</span>
+                        </div>
+                        <h3>Landing Page Development</h3>
+                        <p class="service-card__lead">
+                            Focused single-page websites designed around one clear offer, event, product
+                            launch, or lead-generation goal.
+                        </p>
+                        <dl class="service-card__details">
+                            <div>
+                                <dt>Problem Solved</dt>
+                                <dd>Eliminates distractions so visitors understand your offer and take action.</dd>
+                            </div>
+                            <div>
+                                <dt>Who Needs It</dt>
+                                <dd>New product launches, promotional campaigns, workshops, and creators.</dd>
+                            </div>
+                            <div>
+                                <dt>What You Receive</dt>
+                                <dd>Conversion-focused section flow, responsive layout, and enquiry links.</dd>
+                            </div>
+                        </dl>
+                        <button type="button" class="btn btn-outline service-quote-btn" data-service-category="Landing Page">
+                            Request a Quote &rarr;
+                        </button>
+                    </article>
 
+                    <!-- Service 4 -->
+                    <article class="service-card" data-reveal>
+                        <div class="service-card__top">
+                            <span class="service-card__num" aria-hidden="true">04</span>
+                            <span class="pill">Quote Based</span>
+                        </div>
+                        <h3>Restaurant &amp; Cafe Menu Websites</h3>
+                        <p class="service-card__lead">
+                            Fast, readable digital menu websites built for phone viewing — easy to share
+                            through QR codes, Instagram bios, or Google listings.
+                        </p>
+                        <dl class="service-card__details">
+                            <div>
+                                <dt>Problem Solved</dt>
+                                <dd>Replaces bulky PDFs and unreadable photo menus on mobile screens.</dd>
+                            </div>
+                            <div>
+                                <dt>Who Needs It</dt>
+                                <dd>Cafes, restaurants, cloud kitchens, bakeries, and local food outlets.</dd>
+                            </div>
+                            <div>
+                                <dt>What You Receive</dt>
+                                <dd>Categorized mobile menu, timings, location section, and contact action.</dd>
+                            </div>
+                        </dl>
+                        <button type="button" class="btn btn-outline service-quote-btn" data-service-category="Restaurant / Cafe Menu Website">
+                            Request a Quote &rarr;
+                        </button>
+                    </article>
 
-                    <!-- PROJECT 1: SKILLPROOF -->
+                    <!-- Service 5 -->
+                    <article class="service-card" data-reveal>
+                        <div class="service-card__top">
+                            <span class="service-card__num" aria-hidden="true">05</span>
+                            <span class="pill">Quote Based</span>
+                        </div>
+                        <h3>QR-Based Digital Profile Solutions</h3>
+                        <p class="service-card__lead">
+                            Compact digital identity hubs that bring your important links and brand
+                            details together behind one scannable QR code.
+                        </p>
+                        <dl class="service-card__details">
+                            <div>
+                                <dt>Problem Solved</dt>
+                                <dd>Stops customers from typing long URLs or losing your contact details.</dd>
+                            </div>
+                            <div>
+                                <dt>Who Needs It</dt>
+                                <dd>Business owners, freelancers, event exhibitors, and creators.</dd>
+                            </div>
+                            <div>
+                                <dt>What You Receive</dt>
+                                <dd>Clean mobile profile page, organized link hub, and shareable QR link.</dd>
+                            </div>
+                        </dl>
+                        <button type="button" class="btn btn-outline service-quote-btn" data-service-category="QR Digital Profile Solution">
+                            Request a Quote &rarr;
+                        </button>
+                    </article>
 
-                    <article class="project-card">
+                    <!-- Service 6 -->
+                    <article class="service-card" data-reveal>
+                        <div class="service-card__top">
+                            <span class="service-card__num" aria-hidden="true">06</span>
+                            <span class="pill">Quote Based</span>
+                        </div>
+                        <h3>Website UI/UX Improvements</h3>
+                        <p class="service-card__lead">
+                            Visual refreshes, layout cleanup, mobile responsiveness fixes, and usability
+                            upgrades for existing static websites.
+                        </p>
+                        <dl class="service-card__details">
+                            <div>
+                                <dt>Problem Solved</dt>
+                                <dd>Fixes dated visuals, cramped mobile layouts, and unclear navigation.</dd>
+                            </div>
+                            <div>
+                                <dt>Who Needs It</dt>
+                                <dd>Owners of existing HTML/CSS websites needing a cleaner, sharper look.</dd>
+                            </div>
+                            <div>
+                                <dt>What You Receive</dt>
+                                <dd>Improved spacing, typography, hierarchy, accessibility, and mobile polish.</dd>
+                            </div>
+                        </dl>
+                        <button type="button" class="btn btn-outline service-quote-btn" data-service-category="Website UI/UX Improvement">
+                            Request a Quote &rarr;
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
 
+        <!-- =====================================================
+             3. FEATURED PROJECTS SECTION
+             ===================================================== -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow">SELECTED WORK</p>
+                    <h2>Featured <span>Projects</span></h2>
+                    <p>
+                        Real products, active prototypes, and completed design concepts.
+                        Statuses are labeled transparently — live products, in-progress builds,
+                        and completed concepts are clearly distinguished.
+                    </p>
+                </div>
+
+                <!-- Featured Live Product: SmartConnect QR -->
+                <article class="featured-project" data-reveal>
+                    <div class="featured-project__media">
                         <img
-                            class="project-card__preview"
-                            src="assets/images/projects/skillproof/cover.svg"
-                            alt="SkillProof student dashboard preview showing the verified test workflow"
+                            src="assets/images/projects/smartconnect-qr/cover.svg"
+                            alt="Stylized product overview illustration for ADARSH.EXE SmartConnect QR"
+                            width="960"
+                            height="540"
                             loading="lazy"
                             decoding="async">
+                    </div>
+
+                    <div class="featured-project__body">
+                        <div class="project-meta-row">
+                            <span class="pill pill-live">Live Product</span>
+                            <span class="project-category">DIGITAL IDENTITY PLATFORM</span>
+                        </div>
+
+                        <h3>ADARSH.EXE &mdash; SmartConnect QR</h3>
+                        <p class="featured-project__tagline">One Scan. Multiple Connections.</p>
+                        <p class="featured-project__desc">
+                            A digital identity platform that brings professional links together through
+                            one scannable QR code — making it effortless to share your online presence
+                            from a single link or printed QR.
+                        </p>
+
+                        <dl class="featured-project__info">
+                            <div>
+                                <dt>Contribution</dt>
+                                <dd>Product concept, design &amp; development under ADARSH.EXE</dd>
+                            </div>
+                            <div>
+                                <dt>Source Code</dt>
+                                <dd>Private repository (not publicly accessible)</dd>
+                            </div>
+                        </dl>
+
+                        <div class="project-tags">
+                            <span>Web Platform</span>
+                            <span>QR Identity</span>
+                            <span>Responsive UI</span>
+                            <span>Render Hosting</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a
+                                href="https://smartconnect-qr.onrender.com"
+                                class="btn btn-primary"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Open Live Demo &#8599;
+                            </a>
+                            <button
+                                type="button"
+                                class="btn btn-secondary"
+                                data-detail-type="project"
+                                data-detail-id="smartconnect-qr"
+                                aria-haspopup="dialog">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Other Projects Grid -->
+                <div class="project-grid">
+                    <!-- SkillProof -->
+                    <article class="project-card" data-reveal>
+                        <div class="project-card__media">
+                            <img
+                                class="project-card__preview"
+                                src="assets/images/projects/skillproof/cover.svg"
+                                alt="SkillProof student overview reconstructed UI preview"
+                                loading="lazy"
+                                decoding="async">
+                        </div>
 
                         <div class="project-content">
-
-                            <p class="project-category">
-                                SKILL DEVELOPMENT &amp; VERIFICATION
-                            </p>
+                            <div class="project-meta-row">
+                                <span class="pill pill-progress">In Progress</span>
+                                <span class="project-category">EDTECH PROTOTYPE</span>
+                            </div>
 
                             <h3>SkillProof</h3>
-
                             <p>
-                                An independent skill evidence and verification platform
-                                where students submit project evidence and teachers evaluate
-                                competencies through structured rubrics and feedback.
+                                An independent skill evidence and verification web application where
+                                students submit project evidence and teachers evaluate competencies
+                                with structured rubrics and feedback.
                             </p>
 
                             <div class="project-tags">
                                 <span>Python</span>
                                 <span>MySQL</span>
+                                <span>HTML/CSS/JS</span>
                                 <span>Security</span>
-                                <span>EdTech</span>
                             </div>
 
-                            <a
-                                href="#project-details"
-                                class="project-link"
-                                data-detail-type="project"
-                                data-detail-id="skillproof"
-                                aria-haspopup="dialog">
-
-                                View Project Details
-
-                            </a>
-
+                            <div class="project-card__footer">
+                                <button
+                                    type="button"
+                                    class="project-link"
+                                    data-detail-type="project"
+                                    data-detail-id="skillproof"
+                                    aria-haspopup="dialog">
+                                    View Project Details &rarr;
+                                </button>
+                                <span class="project-note-inline">No public live demo</span>
+                            </div>
                         </div>
-
                     </article>
 
-
-                    <!-- PROJECT 2: ARYWARTH FOOD -->
-
-                    <article class="project-card">
-
-                        <img
-                            class="project-card__preview"
-                            src="assets/images/projects/arywarth-food/cover.jpg"
-                            alt="Arywarth Makhana packaging design preview"
-                            loading="lazy"
-                            decoding="async">
+                    <!-- Arywarth Food -->
+                    <article class="project-card" data-reveal>
+                        <div class="project-card__media">
+                            <img
+                                class="project-card__preview"
+                                src="assets/images/projects/arywarth-food/cover.jpg"
+                                alt="Arywarth Makhana packaging design concept showing plain and roasted variants"
+                                loading="lazy"
+                                decoding="async">
+                        </div>
 
                         <div class="project-content">
+                            <div class="project-meta-row">
+                                <span class="pill pill-completed">Completed Concept</span>
+                                <span class="project-category">PACKAGING &amp; DESIGN</span>
+                            </div>
 
-                            <p class="project-category">
-                                PACKAGING & DESIGN
-                            </p>
-
-                            <h3>Arywarth Food</h3>
-
+                            <h3>Arywarth Food &mdash; Makhana Packaging</h3>
                             <p>
-                                Makhana packaging design work focused on
-                                product presentation and visual communication.
+                                Packaging design concept for plain and roasted Makhana variants (100 g
+                                and 250 g), exploring a clean green, cream, and gold visual identity.
                             </p>
 
                             <div class="project-tags">
-
-                                <span>Makhana</span>
-
                                 <span>Packaging</span>
-
+                                <span>Visual Identity</span>
                                 <span>Graphic Design</span>
-
                             </div>
 
-                            <a
-                                href="#project-details"
-                                class="project-link"
-                                data-detail-type="project"
-                                data-detail-id="arywarth-food"
-                                aria-haspopup="dialog">
-
-                                View Project Details
-
-                            </a>
-
+                            <div class="project-card__footer">
+                                <button
+                                    type="button"
+                                    class="project-link"
+                                    data-detail-type="project"
+                                    data-detail-id="arywarth-food"
+                                    aria-haspopup="dialog">
+                                    View Project Details &rarr;
+                                </button>
+                            </div>
                         </div>
-
                     </article>
 
-
-
-                    <!-- PROJECT 3: LAZZLE -->
-
-                    <article class="project-card">
-
-                        <img
-                            class="project-card__preview"
-                            src="assets/images/projects/lazzle/cover.jpg"
-                            alt="LAZZLE kitchen sink promotional banner preview"
-                            loading="lazy"
-                            decoding="async">
+                    <!-- LAZZLE -->
+                    <article class="project-card" data-reveal>
+                        <div class="project-card__media">
+                            <img
+                                class="project-card__preview"
+                                src="assets/images/projects/lazzle/cover.jpg"
+                                alt="LAZZLE kitchen sink promotional banner designed in Canva"
+                                loading="lazy"
+                                decoding="async">
+                        </div>
 
                         <div class="project-content">
+                            <div class="project-meta-row">
+                                <span class="pill pill-completed">Completed</span>
+                                <span class="project-category">PROMOTIONAL DESIGN</span>
+                            </div>
 
-                            <p class="project-category">
-                                PROMOTIONAL DESIGN
-                            </p>
-
-                            <h3>LAZZLE Kitchen Sink</h3>
-
+                            <h3>LAZZLE &mdash; Kitchen Sink Banner</h3>
                             <p>
-                                A promotional banner designed to present
-                                the LAZZLE kitchen sink range for
-                                digital communication.
+                                A promotional banner created in Canva for UrbanEdge Sinks LLP to
+                                present the LAZZLE kitchen sink range for digital communication.
                             </p>
 
                             <div class="project-tags">
-
-                                <span>Product Campaign</span>
-
                                 <span>Canva</span>
-
+                                <span>Banner Design</span>
                                 <span>Digital Media</span>
-
                             </div>
 
-                            <a
-                                href="#project-details"
-                                class="project-link"
-                                data-detail-type="project"
-                                data-detail-id="lazzle"
-                                aria-haspopup="dialog">
-
-                                View Project Details
-
-                            </a>
-
+                            <div class="project-card__footer">
+                                <button
+                                    type="button"
+                                    class="project-link"
+                                    data-detail-type="project"
+                                    data-detail-id="lazzle"
+                                    aria-haspopup="dialog">
+                                    View Project Details &rarr;
+                                </button>
+                            </div>
                         </div>
-
                     </article>
-
-
                 </div>
-
             </div>
-
         </section>
 
-
-
         <!-- =====================================================
-             HACKATHON EXPERIENCE
+             4. PROJECT WORKFLOW / PROCESS SECTION
              ===================================================== -->
-
-        <section class="experience-section" id="experience">
-
+        <section class="section section-alt" id="process">
             <div class="container">
-
-                <div class="section-heading">
-
-                    <p class="section-label">PRACTICAL EXPOSURE</p>
-
-                    <h2>Hackathon <span>Experience</span></h2>
-
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow">HOW IT WORKS</p>
+                    <h2>A Clear 6-Step <span>Project Workflow</span></h2>
                     <p>
-                        Learning through collaboration, technical research and hands-on
-                        problem-solving in a time-bound development environment.
+                        Straightforward communication from your first enquiry to final delivery —
+                        structured so you always know what comes next.
                     </p>
-
                 </div>
 
-                <article class="experience-card">
+                <ol class="workflow-grid">
+                    <li class="workflow-step" data-reveal>
+                        <span class="workflow-step__num">01</span>
+                        <h3>Initial Discussion</h3>
+                        <p>Share your business idea, website goals, and what you want visitors to do.</p>
+                    </li>
+                    <li class="workflow-step" data-reveal>
+                        <span class="workflow-step__num">02</span>
+                        <h3>Requirement Understanding</h3>
+                        <p>We align on pages, content, features, visual direction, and practical scope.</p>
+                    </li>
+                    <li class="workflow-step" data-reveal>
+                        <span class="workflow-step__num">03</span>
+                        <h3>Project Proposal</h3>
+                        <p>Receive a clear summary of deliverables and a tailored quote before work starts.</p>
+                    </li>
+                    <li class="workflow-step" data-reveal>
+                        <span class="workflow-step__num">04</span>
+                        <h3>Design &amp; Development</h3>
+                        <p>Building the responsive layout, visual styling, navigation, and core interactions.</p>
+                    </li>
+                    <li class="workflow-step" data-reveal>
+                        <span class="workflow-step__num">05</span>
+                        <h3>Testing &amp; Review</h3>
+                        <p>Checking mobile/desktop responsiveness, links, forms, and refining feedback.</p>
+                    </li>
+                    <li class="workflow-step" data-reveal>
+                        <span class="workflow-step__num">06</span>
+                        <h3>Final Delivery</h3>
+                        <p>Handover of clean, ready-to-deploy files and guidance for publishing online.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
 
+        <!-- =====================================================
+             5. EXPERIENCE (NEUTRAL HACKATHON ENTRY)
+             ===================================================== -->
+        <section class="section" id="experience">
+            <div class="container">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow">PRACTICAL EXPOSURE</p>
+                    <h2>Collaborative <span>Experience</span></h2>
+                    <p>
+                        Learning through teamwork, codebase exploration, and practical problem-solving
+                        in a time-bound project environment.
+                    </p>
+                </div>
+
+                <article class="experience-card" data-reveal>
                     <div class="experience-card__top">
                         <div>
-                            <p class="experience-card__eyebrow">GRAND FINALE · 11 DECEMBER 2026</p>
-                            <h3>Google Elite Hackathon 2026</h3>
-                            <p class="experience-card__track">Smart Education Track · Scope Global Skills University (SGSU), Bhopal</p>
+                            <p class="experience-card__eyebrow">TEAM-BASED PROJECT &middot; 2026</p>
+                            <h3>Smart Education Hackathon Project &mdash; 2026</h3>
+                            <p class="experience-card__track">Smart Education Track &middot; Collaborative Prototype</p>
                         </div>
-                        <span class="experience-card__badge">Participant</span>
+                        <span class="pill pill-progress">Team Participant</span>
                     </div>
 
                     <p class="experience-card__description">
-                        Participated in the Grand Finale of Google Elite Hackathon 2026,
-                        held on 11 December 2026 at Scope Global Skills University (SGSU),
-                        Bhopal, Madhya Pradesh. The team-based experience provided practical
-                        exposure to application workflows, technical research and collaborative
-                        problem-solving in the Smart Education track.
+                        Participated in a team-based Smart Education hackathon project during 2026,
+                        gaining hands-on exposure to application workflows, technical research, and
+                        collaborative interface design.
                     </p>
 
                     <div class="experience-card__work">
-                        <h4>Areas of contribution and exploration</h4>
+                        <h4>Areas of contribution and learning</h4>
                         <ul>
                             <li>Explored application architecture and the structure of an existing codebase.</li>
-                            <li>Researched backend workflow and deployment requirements, including Render hosting.</li>
+                            <li>Researched backend workflows and deployment considerations, including Render hosting.</li>
                             <li>Contributed to dashboard interface redesign on a shared prototype.</li>
                         </ul>
                     </div>
 
                     <p class="experience-card__note">
-                        Team-based experience. The points above describe my own areas of work
-                        and learning, not sole ownership of the shared application.
+                        Note: This describes my personal areas of work and learning within a shared team
+                        environment, not sole ownership of the application.
                     </p>
-
                 </article>
-
             </div>
-
         </section>
 
-
         <!-- =====================================================
-             4. ABOUT SECTION
+             6. ABOUT SECTION
              ===================================================== -->
-
-        <section class="about-section" id="about">
-
+        <section class="section section-alt" id="about">
             <div class="container">
-
-
-                <div class="section-heading">
-
-                    <p class="section-label">
-                        WHO I AM
-                    </p>
-
-                    <h2>
-                        About <span>ADARSH.EXE</span>
-                    </h2>
-
-                </div>
-
-
-
-                <div class="about-content">
-
-
-                    <div class="about-text">
-
-                        <h3>
-                            Curiosity is the beginning of every innovation.
-                        </h3>
-
+                <div class="about-grid">
+                    <div class="about-text" data-reveal>
+                        <p class="eyebrow">ABOUT ADARSH.EXE</p>
+                        <h2>Building Practical Digital Products with <span>Purpose.</span></h2>
                         <p>
-                            I'm Adarsh Tiwari, a multidisciplinary technology
-                            explorer with an interest in programming,
-                            artificial intelligence, data science and
-                            creative digital solutions.
+                            I'm <strong>Adarsh Tiwari</strong>, a <strong>BCA student</strong> and
+                            independent technology enthusiast focused on building clean, useful, and
+                            reliable websites under the brand <strong>ADARSH.EXE</strong>.
                         </p>
-
                         <p>
-                            My approach is simple: understand the problem,
-                            think logically, learn continuously and build
-                            something meaningful.
+                            I believe good digital work comes from understanding the real problem first,
+                            structuring solutions logically, and paying attention to clarity, usability,
+                            and responsive design. Every project is an opportunity to deliver genuine
+                            value while sharpening my engineering foundations.
                         </p>
-
                         <p>
-                            ADARSH.EXE represents my journey of learning,
-                            experimenting and transforming ideas into
-                            practical projects.
+                            Whether you need a business website, a personal portfolio, a restaurant menu
+                            site, or a QR-based digital profile, I focus on straightforward communication
+                            and honest, deliverable work.
                         </p>
-
                     </div>
 
+                    <div class="about-cards" data-reveal>
+                        <div class="about-highlight">
+                            <p class="eyebrow">BRAND PHILOSOPHY</p>
+                            <h3>Curiosity Beyond <span>Code.</span></h3>
+                            <p>
+                                Technology should strengthen human clarity, creativity, and
+                                problem-solving — not add unnecessary complexity.
+                            </p>
+                        </div>
 
-
-                    <div class="about-highlight">
-
-                        <p class="highlight-label">
-                            MY PHILOSOPHY
-                        </p>
-
-                        <h3>
-                            Think First.<br>
-                            AI Second.
-                        </h3>
-
-                        <p>
-                            Technology should strengthen human creativity
-                            and problem-solving, not replace independent
-                            thinking.
-                        </p>
-
+                        <div class="about-facts">
+                            <div>
+                                <span>Creator</span>
+                                <strong>Adarsh Tiwari</strong>
+                            </div>
+                            <div>
+                                <span>Education</span>
+                                <strong>BCA Student</strong>
+                            </div>
+                            <div>
+                                <span>Focus</span>
+                                <strong>Web &amp; Digital Solutions</strong>
+                            </div>
+                            <div>
+                                <span>Approach</span>
+                                <strong>Think &middot; Build &middot; Refine</strong>
+                            </div>
+                        </div>
                     </div>
-
-
                 </div>
-
             </div>
-
         </section>
 
-
-
         <!-- =====================================================
-             5. CAPABILITIES SECTION
+             7. SKILLS & TECHNOLOGY SECTION
              ===================================================== -->
-
-        <section class="capabilities-section" id="capabilities">
-
+        <section class="section" id="skills">
             <div class="container">
-
-
-                <div class="section-heading">
-
-                    <p class="section-label">
-                        WHAT I EXPLORE
-                    </p>
-
-                    <h2>
-                        Skills & <span>Capabilities</span>
-                    </h2>
-
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow">SKILLS &amp; TOOLS</p>
+                    <h2>Grounded Technical <span>Foundations</span></h2>
                     <p>
-                        Technology, creativity and continuous learning
-                        come together in my work.
+                        Technologies and tools reflected directly in my portfolio and project work —
+                        with honest level indicators and zero exaggeration.
                     </p>
-
                 </div>
 
-
-
-                <div class="capabilities-grid">
-
-
-                    <!-- WEB DEVELOPMENT -->
-
-                    <article
-                        class="capability-card"
-                        role="button"
-                        tabindex="0"
-                        aria-haspopup="dialog"
-                        aria-label="Explore Web Development details"
-                        data-detail-type="capability"
-                        data-detail-id="web-development">
-
-                        <h3>Web Development</h3>
-
-                        <p>
-                            Building structured and responsive web
-                            experiences using HTML and CSS, while
-                            exploring modern development concepts.
-                        </p>
-
-                        <span class="capability-card__hint">
-                            Explore details
-                        </span>
-
+                <div class="skills-grid">
+                    <article class="skill-card" role="button" tabindex="0" aria-haspopup="dialog"
+                        data-detail-type="capability" data-detail-id="web-development" data-reveal>
+                        <div class="skill-card__top">
+                            <h3>HTML5 &amp; CSS3</h3>
+                            <span class="skill-level level-working">Working Knowledge</span>
+                        </div>
+                        <p>Semantic page structure, modern CSS Grid/Flexbox layouts, responsive design, and accessible styling.</p>
+                        <span class="skill-card__hint">Explore details &rarr;</span>
                     </article>
 
-
-
-                    <!-- PYTHON PROGRAMMING -->
-
-                    <article
-                        class="capability-card"
-                        role="button"
-                        tabindex="0"
-                        aria-haspopup="dialog"
-                        aria-label="Explore Python Programming details"
-                        data-detail-type="capability"
-                        data-detail-id="python-programming">
-
-                        <h3>Python Programming</h3>
-
-                        <p>
-                            Exploring programming fundamentals,
-                            logical problem-solving and practical
-                            software development with Python.
-                        </p>
-
-                        <span class="capability-card__hint">
-                            Explore details
-                        </span>
-
+                    <article class="skill-card" role="button" tabindex="0" aria-haspopup="dialog"
+                        data-detail-type="capability" data-detail-id="javascript-interactivity" data-reveal>
+                        <div class="skill-card__top">
+                            <h3>JavaScript (Vanilla)</h3>
+                            <span class="skill-level level-developing">Developing</span>
+                        </div>
+                        <p>DOM manipulation, interactive modals, navigation state, form validation, and smooth UI behaviors.</p>
+                        <span class="skill-card__hint">Explore details &rarr;</span>
                     </article>
 
-
-
-                    <!-- AI AND MACHINE LEARNING -->
-
-                    <article
-                        class="capability-card"
-                        role="button"
-                        tabindex="0"
-                        aria-haspopup="dialog"
-                        aria-label="Explore AI and Machine Learning details"
-                        data-detail-type="capability"
-                        data-detail-id="ai-machine-learning">
-
-                        <h3>AI & Machine Learning</h3>
-
-                        <p>
-                            Learning artificial intelligence,
-                            machine learning concepts and their
-                            practical applications.
-                        </p>
-
-                        <span class="capability-card__hint">
-                            Explore details
-                        </span>
-
+                    <article class="skill-card" role="button" tabindex="0" aria-haspopup="dialog"
+                        data-detail-type="capability" data-detail-id="creative-design" data-reveal>
+                        <div class="skill-card__top">
+                            <h3>Visual &amp; Promo Design</h3>
+                            <span class="skill-level level-working">Working Knowledge</span>
+                        </div>
+                        <p>Product presentation, promotional banners, packaging concepts, and brand communication using Canva.</p>
+                        <span class="skill-card__hint">Explore details &rarr;</span>
                     </article>
 
+                    <article class="skill-card" role="button" tabindex="0" aria-haspopup="dialog"
+                        data-detail-type="capability" data-detail-id="git-workflow" data-reveal>
+                        <div class="skill-card__top">
+                            <h3>Git &amp; GitHub</h3>
+                            <span class="skill-level level-developing">Practical Use</span>
+                        </div>
+                        <p>Version control workflows, managing static repositories, and publishing websites via modern hosts like Render.</p>
+                        <span class="skill-card__hint">Explore details &rarr;</span>
+                    </article>
 
+                    <article class="skill-card" role="button" tabindex="0" aria-haspopup="dialog"
+                        data-detail-type="capability" data-detail-id="python-basics" data-reveal>
+                        <div class="skill-card__top">
+                            <h3>Python &amp; MySQL Basics</h3>
+                            <span class="skill-level level-foundation">Foundational</span>
+                        </div>
+                        <p>Core programming logic and relational database concepts applied inside the SkillProof prototype.</p>
+                        <span class="skill-card__hint">Explore details &rarr;</span>
+                    </article>
 
-                    <!-- DATA SCIENCE -->
+                    <article class="skill-card" role="button" tabindex="0" aria-haspopup="dialog"
+                        data-detail-type="capability" data-detail-id="problem-solving" data-reveal>
+                        <div class="skill-card__top">
+                            <h3>Structured Problem Solving</h3>
+                            <span class="skill-level level-working">Core Habit</span>
+                        </div>
+                        <p>Breaking requirements into clear steps: analyze the problem, design the flow, build, and test thoroughly.</p>
+                        <span class="skill-card__hint">Explore details &rarr;</span>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-                    <article
-                        class="capability-card"
-                        role="button"
-                        tabindex="0"
-                        aria-haspopup="dialog"
-                        aria-label="Explore Data Science details"
-                        data-detail-type="capability"
-                        data-detail-id="data-science">
+        <!-- =====================================================
+             8. LEARNING JOURNEY SECTION
+             ===================================================== -->
+        <section class="section section-alt" id="learning">
+            <div class="container">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow">LEARNING JOURNEY</p>
+                    <h2>Long-Term Growth &amp; <span>Exploration</span></h2>
+                    <p>
+                        These areas represent my active learning roadmap and long-term academic interests
+                        — not claimed professional services or senior expertise.
+                    </p>
+                </div>
 
+                <div class="learning-grid">
+                    <article class="learning-card" data-reveal>
+                        <span class="pill">Learning Goal</span>
+                        <h3>Python</h3>
+                        <p>Deepening core Python fundamentals, clean scripting, and software problem-solving through steady practice.</p>
+                    </article>
+
+                    <article class="learning-card" data-reveal>
+                        <span class="pill">Learning Goal</span>
                         <h3>Data Science</h3>
-
-                        <p>
-                            Exploring data analysis, databases,
-                            data visualization and techniques
-                            for understanding information.
-                        </p>
-
-                        <span class="capability-card__hint">
-                            Explore details
-                        </span>
-
+                        <p>Exploring how data is organized, analyzed, and visualized to support clearer decisions.</p>
                     </article>
 
-
-
-                    <!-- CREATIVE DESIGN -->
-
-                    <article
-                        class="capability-card"
-                        role="button"
-                        tabindex="0"
-                        aria-haspopup="dialog"
-                        aria-label="Explore Creative Design details"
-                        data-detail-type="capability"
-                        data-detail-id="creative-design">
-
-                        <h3>Creative Design</h3>
-
-                        <p>
-                            Exploring visual identity, branding,
-                            digital presentation and creative
-                            communication.
-                        </p>
-
-                        <span class="capability-card__hint">
-                            Explore details
-                        </span>
-
+                    <article class="learning-card" data-reveal>
+                        <span class="pill">Learning Goal</span>
+                        <h3>Artificial Intelligence</h3>
+                        <p>Studying foundational AI concepts and practical ways intelligent tools support human workflows.</p>
                     </article>
 
-
-
-                    <!-- PROBLEM SOLVING -->
-
-                    <article
-                        class="capability-card"
-                        role="button"
-                        tabindex="0"
-                        aria-haspopup="dialog"
-                        aria-label="Explore Problem Solving details"
-                        data-detail-type="capability"
-                        data-detail-id="problem-solving">
-
-                        <h3>Problem Solving</h3>
-
-                        <p>
-                            Breaking complex problems into smaller
-                            steps and developing logical,
-                            practical solutions.
-                        </p>
-
-                        <span class="capability-card__hint">
-                            Explore details
-                        </span>
-
+                    <article class="learning-card" data-reveal>
+                        <span class="pill">Learning Goal</span>
+                        <h3>Machine Learning</h3>
+                        <p>Building gradual conceptual understanding of models, training data, and evaluation fundamentals.</p>
                     </article>
 
-
+                    <article class="learning-card" data-reveal>
+                        <span class="pill">Ongoing Practice</span>
+                        <h3>Advanced Problem Solving</h3>
+                        <p>Strengthening algorithmic thinking, debugging discipline, and structured system design step by step.</p>
+                    </article>
                 </div>
-
             </div>
-
         </section>
-
-
 
         <!-- =====================================================
-             6. CONTACT SECTION
-             LinkedIn button is in subsection 6.1
+             9. CONTACT & PROJECT ENQUIRY SECTION
              ===================================================== -->
-
-        <section class="contact-section" id="contact">
-
+        <section class="section" id="contact">
             <div class="container">
-
-                <div class="contact-content">
-
-
-                    <p class="section-label">
-                        HAVE AN IDEA?
-                    </p>
-
-
-                    <h2>
-                        Let's Build Something
-                        <span>Meaningful.</span>
-                    </h2>
-
-
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow">START A PROJECT</p>
+                    <h2>Let's Build Something <span>Useful.</span></h2>
                     <p>
-                        Have a project idea, collaboration opportunity
-                        or just want to connect?
-                        Let's start a conversation.
+                        Tell me about your website or digital profile idea. This form validates your
+                        details locally and prepares a ready-to-send message — no silent fake submissions.
                     </p>
-
-
-
-                    <!-- EMAIL AND WHATSAPP BUTTONS -->
-
-                    <div class="hero-actions">
-
-                        <a
-                            href="mailto:adarshsantoshtiwari9@gmail.com?subject=Project%20Inquiry"
-                            class="btn btn-primary">
-
-                            Send Email
-
-                        </a>
-
-
-                        <a
-                            href="https://wa.me/918602643123?text=Hello%2C%20I%20would%20like%20to%20discuss%20a%20project."
-                            class="btn btn-secondary"
-                            target="_blank"
-                            rel="noopener noreferrer">
-
-                            WhatsApp
-
-                        </a>
-
-                    </div>
-
-
-
-                    <!-- =================================================
-                         6.1 SOCIAL LINKS
-                         LINKEDIN BUTTON — UPDATE YOUR PROFILE URL HERE
-                         ================================================= -->
-
-                    <div class="social-links">
-
-
-                        <!-- GITHUB -->
-
-                        <a
-                            href="https://github.com/adarshsantoshtiwari9-code"
-                            target="_blank"
-                            rel="noopener noreferrer">
-
-                            GitHub
-
-                        </a>
-
-
-                        <!-- INSTAGRAM -->
-
-                        <a
-                            href="https://www.instagram.com/just_adarsh.exe/"
-                            target="_blank"
-                            rel="noopener noreferrer">
-
-                            Instagram
-
-                        </a>
-
-
-                        <!-- LINKEDIN
-                             Replace https://www.linkedin.com/
-                             with your personal LinkedIn profile URL.
-                        -->
-
-                        <a
-                            href="https://www.linkedin.com/"
-                            class="linkedin-link"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="Visit ADARSH.EXE on LinkedIn">
-
-                            LinkedIn
-
-                        </a>
-
-
-                    </div>
-
                 </div>
 
+                <div class="contact-layout">
+                    <!-- Left: Direct Contact Channels -->
+                    <div class="contact-info" data-reveal>
+                        <div class="contact-info__card">
+                            <h3>Direct Channels</h3>
+                            <p>
+                                Reach out through a verified channel below. Personal phone details are
+                                kept private and are not published on this site.
+                            </p>
+
+                            <div class="contact-channels" id="contact-channels">
+                                <!-- Email (Populated / kept configurable by JS) -->
+                                <a
+                                    id="direct-email-link"
+                                    class="channel-item"
+                                    href="mailto:adarshsantoshtiwari9@gmail.com?subject=ADARSH.EXE%20Project%20Enquiry">
+                                    <span class="channel-item__label">Email</span>
+                                    <span class="channel-item__value" id="direct-email-value">adarshsantoshtiwari9@gmail.com</span>
+                                    <span class="channel-item__arrow" aria-hidden="true">&rarr;</span>
+                                </a>
+
+                                <!-- Business WhatsApp (Automatically shown ONLY when configured in script.js) -->
+                                <a
+                                    id="direct-whatsapp-link"
+                                    class="channel-item"
+                                    href="#"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    hidden>
+                                    <span class="channel-item__label">Business WhatsApp</span>
+                                    <span class="channel-item__value">Start a business chat</span>
+                                    <span class="channel-item__arrow" aria-hidden="true">&#8599;</span>
+                                </a>
+
+                                <a
+                                    id="direct-github-link"
+                                    class="channel-item"
+                                    href="https://github.com/adarshsantoshtiwari9-code"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                    <span class="channel-item__label">GitHub</span>
+                                    <span class="channel-item__value">adarshsantoshtiwari9-code</span>
+                                    <span class="channel-item__arrow" aria-hidden="true">&#8599;</span>
+                                </a>
+
+                                <a
+                                    id="direct-instagram-link"
+                                    class="channel-item"
+                                    href="https://www.instagram.com/just_adarsh.exe/"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                    <span class="channel-item__label">Instagram</span>
+                                    <span class="channel-item__value">@just_adarsh.exe</span>
+                                    <span class="channel-item__arrow" aria-hidden="true">&#8599;</span>
+                                </a>
+
+                                <!-- LinkedIn (Automatically shown ONLY when verified URL is configured in script.js) -->
+                                <a
+                                    id="direct-linkedin-link"
+                                    class="channel-item"
+                                    href="#"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    hidden>
+                                    <span class="channel-item__label">LinkedIn</span>
+                                    <span class="channel-item__value">Connect on LinkedIn</span>
+                                    <span class="channel-item__arrow" aria-hidden="true">&#8599;</span>
+                                </a>
+                            </div>
+
+                            <p class="contact-privacy-note">
+                                <strong>Privacy Note:</strong> This static portfolio has no backend server.
+                                Form details stay in your browser until you choose to open your email app
+                                or copy the enquiry summary.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Right: Project Enquiry Form (Zero-Backend Handoff) -->
+                    <div class="contact-form-wrap" data-reveal>
+                        <form id="enquiry-form" class="enquiry-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-field">
+                                    <label for="client-name">Client Name <span class="req">*</span></label>
+                                    <input
+                                        type="text"
+                                        id="client-name"
+                                        name="clientName"
+                                        autocomplete="name"
+                                        placeholder="Your full name"
+                                        required>
+                                    <span class="field-error" id="error-client-name" role="alert"></span>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="client-email">Email Address <span class="req">*</span></label>
+                                    <input
+                                        type="email"
+                                        id="client-email"
+                                        name="clientEmail"
+                                        autocomplete="email"
+                                        placeholder="you@example.com"
+                                        required>
+                                    <span class="field-error" id="error-client-email" role="alert"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-field">
+                                    <label for="business-name">Business Name <span class="opt">(optional)</span></label>
+                                    <input
+                                        type="text"
+                                        id="business-name"
+                                        name="businessName"
+                                        autocomplete="organization"
+                                        placeholder="Brand, cafe, or studio name">
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="project-category">Project Category <span class="req">*</span></label>
+                                    <select id="project-category" name="projectCategory" required>
+                                        <option value="">Select a category</option>
+                                        <option value="Business Website">Business Website</option>
+                                        <option value="Personal Portfolio">Personal Portfolio</option>
+                                        <option value="Landing Page">Landing Page</option>
+                                        <option value="Restaurant / Cafe Menu Website">Restaurant / Cafe Menu Website</option>
+                                        <option value="QR Digital Profile Solution">QR Digital Profile Solution</option>
+                                        <option value="Website UI/UX Improvement">Website UI/UX Improvement</option>
+                                        <option value="Other Digital Solution">Other Digital Solution</option>
+                                    </select>
+                                    <span class="field-error" id="error-project-category" role="alert"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-field">
+                                    <label for="budget-range">Budget Range <span class="opt">(optional)</span></label>
+                                    <select id="budget-range" name="budgetRange">
+                                        <option value="">Prefer to discuss</option>
+                                        <option value="Starter / Small Scope">Starter / Small Scope</option>
+                                        <option value="Standard Business Website">Standard Business Website</option>
+                                        <option value="Custom Scope / Quote Needed">Custom Scope / Quote Needed</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-field">
+                                    <label for="preferred-contact">Preferred Contact Method <span class="req">*</span></label>
+                                    <select id="preferred-contact" name="preferredContact" required>
+                                        <option value="Email">Email</option>
+                                        <option value="Instagram DM">Instagram DM</option>
+                                        <!-- Business WhatsApp option added automatically if configured -->
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="project-description">Project Description <span class="req">*</span></label>
+                                <textarea
+                                    id="project-description"
+                                    name="projectDescription"
+                                    rows="4"
+                                    placeholder="Briefly describe what you need, your goals, and any reference links..."
+                                    required></textarea>
+                                <span class="field-error" id="error-project-description" role="alert"></span>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    Prepare Enquiry Draft &rarr;
+                                </button>
+                                <button type="button" id="reset-enquiry-btn" class="btn btn-secondary">
+                                    Clear Form
+                                </button>
+                            </div>
+
+                            <!-- Honest Zero-Backend Handoff Panel -->
+                            <div id="enquiry-handoff" class="enquiry-handoff" hidden aria-live="polite">
+                                <div class="enquiry-handoff__head">
+                                    <span class="pill pill-live">Draft Ready</span>
+                                    <h4>Your enquiry message is prepared (not yet sent).</h4>
+                                </div>
+                                <p class="enquiry-handoff__desc">
+                                    Review the summary below, then open it in your email app or copy it to
+                                    send via your preferred channel.
+                                </p>
+                                <pre id="enquiry-preview" class="enquiry-preview"></pre>
+                                <div class="enquiry-handoff__actions">
+                                    <a id="handoff-email-btn" class="btn btn-primary" href="#">
+                                        Open Email Draft &#8599;
+                                    </a>
+                                    <a
+                                        id="handoff-whatsapp-btn"
+                                        class="btn btn-outline"
+                                        href="#"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        hidden>
+                                        Send via Business WhatsApp &#8599;
+                                    </a>
+                                    <button type="button" id="copy-enquiry-btn" class="btn btn-secondary">
+                                        Copy Message
+                                    </button>
+                                </div>
+                                <p id="copy-status" class="copy-status" role="status"></p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
             </div>
-
         </section>
-
-
     </main>
 
-
-
     <!-- =====================================================
-         7. FOOTER
+         FOOTER
          ===================================================== -->
-
     <footer class="site-footer">
-
         <div class="container">
-
-            <p>
-                © <time id="current-year">2026</time>
-                ADARSH.EXE. All rights reserved.
-            </p>
-
-            <p>
-                Curiosity Beyond Code.
-            </p>
-
-        </div>
-
-    </footer>
-
-
-
-    <!-- =====================================================
-         8. REUSABLE PROJECT / CAPABILITY DETAIL POPUP
-         ===================================================== -->
-
-    <dialog
-        class="detail-dialog"
-        id="detail-dialog"
-        aria-labelledby="detail-dialog-title">
-
-
-        <div class="detail-dialog__inner">
-
-
-            <div class="detail-dialog__top">
-
-                <div>
-
-                    <p
-                        class="detail-dialog__eyebrow"
-                        id="detail-dialog-eyebrow">
-
-                        DETAILS
-
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="brand" aria-label="ADARSH.EXE Home">
+                        <span class="brand__mark" aria-hidden="true">
+                            <img src="assets/images/favicon.svg" alt="" width="30" height="30">
+                        </span>
+                        <span class="brand__text">ADARSH<span class="brand__accent">.EXE</span></span>
+                    </a>
+                    <p class="footer-tagline">Websites &amp; Digital Experiences, Built for Business.</p>
+                    <p class="footer-note">
+                        Curiosity Beyond Code. Built with clean HTML, CSS, and Vanilla JavaScript by Adarsh Tiwari.
                     </p>
-
-
-                    <h2
-                        class="detail-dialog__title"
-                        id="detail-dialog-title">
-
-                        Details
-
-                    </h2>
-
                 </div>
 
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#process">Process</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#learning">Learning Journey</a></li>
+                    </ul>
+                </div>
 
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul id="footer-social-list">
+                        <li>
+                            <a href="https://smartconnect-qr.onrender.com" target="_blank" rel="noopener noreferrer">
+                                SmartConnect QR &#8599;
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/adarshsantoshtiwari9-code" target="_blank" rel="noopener noreferrer">
+                                GitHub &#8599;
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/just_adarsh.exe/" target="_blank" rel="noopener noreferrer">
+                                Instagram &#8599;
+                            </a>
+                        </li>
+                        <li id="footer-linkedin-item" hidden>
+                            <a id="footer-linkedin-link" href="#" target="_blank" rel="noopener noreferrer">
+                                LinkedIn &#8599;
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-col footer-cta">
+                    <h4>Have a Project in Mind?</h4>
+                    <p>Start with a clear discussion and a tailored quote.</p>
+                    <a href="#contact" class="btn btn-primary btn-sm">Start a Project &rarr;</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <time id="current-year">2026</time> ADARSH.EXE &middot; Adarsh Tiwari. All rights reserved.</p>
+                <p>Think. Build. Refine.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================
+         REUSABLE DETAIL MODAL (PROJECTS & SKILLS)
+         ===================================================== -->
+    <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-dialog-title">
+        <div class="detail-dialog__inner">
+            <div class="detail-dialog__top">
+                <div>
+                    <p class="detail-dialog__eyebrow" id="detail-dialog-eyebrow">DETAILS</p>
+                    <h2 class="detail-dialog__title" id="detail-dialog-title">Details</h2>
+                </div>
                 <button
                     class="detail-dialog__close"
                     id="detail-dialog-close"
                     type="button"
                     aria-label="Close details">
-
                     &times;
-
                 </button>
-
             </div>
 
+            <p class="detail-dialog__summary" id="detail-dialog-summary"></p>
+            <p class="detail-dialog__description" id="detail-dialog-description"></p>
 
-
-            <p
-                class="detail-dialog__summary"
-                id="detail-dialog-summary">
-            </p>
-
-
-            <p
-                class="detail-dialog__description"
-                id="detail-dialog-description">
-            </p>
-
-
-            <div
-                class="detail-dialog__gallery"
-                id="detail-dialog-gallery"
-                aria-label="Project images">
-            </div>
-
-
-            <dl
-                class="detail-dialog__meta"
-                id="detail-dialog-meta">
-            </dl>
-
-
-            <div
-                class="detail-dialog__tags"
-                id="detail-dialog-tags">
-            </div>
-
-
+            <div class="detail-dialog__gallery" id="detail-dialog-gallery" aria-label="Project images"></div>
+            <dl class="detail-dialog__meta" id="detail-dialog-meta"></dl>
+            <div class="detail-dialog__tags" id="detail-dialog-tags"></div>
+            <div class="detail-dialog__actions" id="detail-dialog-actions"></div>
         </div>
-
     </dialog>
-
-
-
-    <!-- =====================================================
-         9. DETAIL POPUP JAVASCRIPT
-         ===================================================== -->
-
-    <script>
-
-        (() => {
-
-            "use strict";
-
-
-            /* =========================================
-               PROJECT DETAILS
-               ========================================= */
-
-            const projectDetails = {
-
-
-                "skillproof": {
-
-                    eyebrow: "SKILL DEVELOPMENT & VERIFICATION PLATFORM",
-
-                    title: "SkillProof",
-
-                    images: [
-
-                        {
-                            src: "assets/images/projects/skillproof/cover.svg",
-                            alt: "SkillProof student overview UI preview using Adarsh Tiwari's verified test data",
-                            caption: "Student Overview — reconstructed UI preview from the tested workflow"
-                        },
-
-                        {
-                            src: "assets/images/projects/skillproof/skill-passport.svg",
-                            alt: "SkillProof Skill Passport UI preview using the saved test record",
-                            caption: "Skill Passport — preview based on the saved API test record"
-                        }
-
-                    ],
-
-                    summary:
-                        "An independent web application for recording student competencies, submitting project evidence and receiving structured teacher evaluations.",
-
-                    description:
-                        "SkillProof connects teacher-created challenges with student evidence submissions and rubric-based evaluation. Students can submit a GitHub repository, an optional demo URL, a project explanation and a learning reflection. Teachers and administrators can review submissions, score rubric criteria and provide written feedback. Evaluations update the student's Skill Passport, including competency status, mastery score and evidence count. The gallery images are carefully reconstructed portfolio UI previews based on implemented screens and verified test data; they are not raw browser screenshots. Final regression testing is still in progress.",
-
-                    meta: [
-
-                        ["Project type", "Independent web application"],
-
-                        ["Role", "Individual project development"],
-
-                        ["Core workflow", "Challenges → Evidence → Evaluation → Skill Passport"],
-
-                        ["Technology", "Python 3.14, MySQL, HTML5, CSS3, JavaScript"],
-
-                        ["Security", "PBKDF2-HMAC-SHA256, CSRF protection and security headers"],
-
-                        ["Status", "Development and final testing in progress"]
-
-                    ],
-
-                    tags: [
-
-                        "Python",
-
-                        "MySQL",
-
-                        "HTML5",
-
-                        "CSS3",
-
-                        "JavaScript",
-
-                        "Authentication",
-
-                        "Application Security"
-
-                    ]
-
-                },
-
-
-                "arywarth-food": {
-
-                    eyebrow: "PACKAGING DESIGN",
-
-                    title: "Arywarth Food — Makhana Packaging",
-
-                    images: [
-
-                        {
-                            src: "assets/images/projects/arywarth-food/cover.jpg",
-
-                            alt: "Arywarth Makhana packaging concept showing plain and roasted variants",
-
-                            caption: "Arywarth — Makhana Packaging Concept"
-                        }
-
-                    ],
-
-                    summary:
-                        "Makhana packaging design work for the Arywarth brand.",
-
-                    description:
-                        "A packaging design concept for plain (raw) and roasted Makhana in 100 g and 250 g variants. The visual explores a premium green, cream and gold identity with product-focused packaging. The image is a design concept board, not a claim that the packaging is in mass production.",
-
-                    meta: [
-
-                        ["Client", "Arywarth Food Private Limited"],
-
-                        ["Project type", "Packaging / Graphic Design"],
-
-                        ["Product", "Plain and Roasted Makhana"],
-
-                        ["Design variants", "100 g and 250 g"],
-
-                        ["Status", "Completed"]
-
-                    ],
-
-                    tags: [
-
-                        "Makhana",
-
-                        "Packaging",
-
-                        "Visual Design",
-
-                        "Brand Presentation"
-
-                    ]
-
-                },
-
-
-                "lazzle": {
-
-                    eyebrow: "PROMOTIONAL DESIGN",
-
-                    title: "LAZZLE — Kitchen Sink Banner",
-
-                    images: [
-
-                        {
-                            src: "assets/images/projects/lazzle/cover.jpg",
-
-                            alt: "LAZZLE kitchen sink promotional banner",
-
-                            caption: "LAZZLE — Kitchen Sink Promotional Banner"
-                        }
-
-                    ],
-
-                    summary:
-                        "A kitchen sink promotional banner designed in Canva for the LAZZLE brand.",
-
-                    description:
-                        "The banner was created for UrbanEdge Sinks LLP to present the LAZZLE kitchen sink range. The original banner artwork can be added to this case study as a project image once it is placed in the website's image folder.",
-
-                    meta: [
-
-                        ["Brand", "LAZZLE"],
-
-                        ["Client", "UrbanEdge Sinks LLP"],
-
-                        ["Tool", "Canva"],
-
-                        ["Project type", "Promotional Banner / Graphic Design"],
-
-                        ["Status", "Completed"]
-
-                    ],
-
-                    tags: [
-
-                        "Kitchen Sinks",
-
-                        "Banner Design",
-
-                        "Canva",
-
-                        "Digital Media"
-
-                    ]
-
-                }
-
-            };
-
-
-
-            /* =========================================
-               CAPABILITY DETAILS
-               ========================================= */
-
-            const capabilityDetails = {
-
-
-                "web-development": {
-
-                    eyebrow: "CAPABILITY",
-
-                    title: "Web Development",
-
-                    summary:
-                        "Building the structure and visual presentation of websites.",
-
-                    description:
-                        "Current focus includes writing structured HTML, styling pages with CSS and learning how to create responsive, usable web experiences. The ADARSH.EXE portfolio itself is one practical website project.",
-
-                    meta: [
-
-                        ["Current focus", "HTML, CSS and responsive layouts"],
-
-                        ["Approach", "Learn concepts and apply them in projects"]
-
-                    ],
-
-                    tags: [
-
-                        "HTML",
-
-                        "CSS",
-
-                        "Frontend",
-
-                        "Responsive Design"
-
-                    ]
-
-                },
-
-
-                "python-programming": {
-
-                    eyebrow: "CAPABILITY",
-
-                    title: "Python Programming",
-
-                    summary:
-                        "Learning programming fundamentals and developing logical solutions with Python.",
-
-                    description:
-                        "The focus is on understanding concepts step by step, practising problem-solving and applying Python to practical tasks rather than relying only on ready-made code.",
-
-                    meta: [
-
-                        ["Current focus", "Python fundamentals and problem-solving"],
-
-                        ["Approach", "Theory followed by practical implementation"]
-
-                    ],
-
-                    tags: [
-
-                        "Python",
-
-                        "Programming Logic",
-
-                        "Practical Learning"
-
-                    ]
-
-                },
-
-
-                "ai-machine-learning": {
-
-                    eyebrow: "CAPABILITY",
-
-                    title: "AI & Machine Learning",
-
-                    summary:
-                        "Exploring artificial intelligence and machine learning concepts.",
-
-                    description:
-                        "Learning how AI and machine learning work, understanding their underlying ideas and exploring practical applications as knowledge develops.",
-
-                    meta: [
-
-                        ["Current focus", "AI and Machine Learning concepts"],
-
-                        ["Approach", "Build understanding through guided practice"]
-
-                    ],
-
-                    tags: [
-
-                        "Artificial Intelligence",
-
-                        "Machine Learning",
-
-                        "Continuous Learning"
-
-                    ]
-
-                },
-
-
-                "data-science": {
-
-                    eyebrow: "CAPABILITY",
-
-                    title: "Data Science",
-
-                    summary:
-                        "Exploring how data can be organised, analysed and communicated.",
-
-                    description:
-                        "Areas of exploration include data analysis, databases and data visualisation, with an emphasis on understanding information and drawing meaningful conclusions.",
-
-                    meta: [
-
-                        ["Current focus", "Data analysis, databases and visualisation"],
-
-                        ["Approach", "Understand data before interpreting it"]
-
-                    ],
-
-                    tags: [
-
-                        "Data",
-
-                        "Analysis",
-
-                        "Databases",
-
-                        "Visualisation"
-
-                    ]
-
-                },
-
-
-                "creative-design": {
-
-                    eyebrow: "CAPABILITY",
-
-                    title: "Creative Design",
-
-                    summary:
-                        "Creating visual communication for brands, products and digital content.",
-
-                    description:
-                        "This area includes exploring visual identity, layout, branding and promotional design. Canva was used to create the LAZZLE kitchen sink promotional banner.",
-
-                    meta: [
-
-                        ["Current focus", "Branding and promotional design"],
-
-                        ["Tool used in a project", "Canva"]
-
-                    ],
-
-                    tags: [
-
-                        "Visual Identity",
-
-                        "Branding",
-
-                        "Canva",
-
-                        "Digital Design"
-
-                    ]
-
-                },
-
-
-                "problem-solving": {
-
-                    eyebrow: "CAPABILITY",
-
-                    title: "Problem Solving",
-
-                    summary:
-                        "Breaking a problem into smaller, understandable steps.",
-
-                    description:
-                        "The working approach is to understand the problem, identify inputs and expected outputs, plan the process, create an algorithm and then implement and test the solution.",
-
-                    meta: [
-
-                        ["Current focus", "Logical thinking and structured solutions"],
-
-                        ["Approach", "Analysis → Algorithm → Implementation"]
-
-                    ],
-
-                    tags: [
-
-                        "Logical Thinking",
-
-                        "Algorithms",
-
-                        "Structured Approach"
-
-                    ]
-
-                }
-
-            };
-
-
-
-            /* =========================================
-               POPUP ELEMENTS
-               ========================================= */
-
-            const dialog =
-                document.getElementById("detail-dialog");
-
-            const eyebrow =
-                document.getElementById("detail-dialog-eyebrow");
-
-            const title =
-                document.getElementById("detail-dialog-title");
-
-            const summary =
-                document.getElementById("detail-dialog-summary");
-
-            const description =
-                document.getElementById("detail-dialog-description");
-
-            const gallery =
-                document.getElementById("detail-dialog-gallery");
-
-            const meta =
-                document.getElementById("detail-dialog-meta");
-
-            const tags =
-                document.getElementById("detail-dialog-tags");
-
-            const closeButton =
-                document.getElementById("detail-dialog-close");
-
-
-
-            /* =========================================
-               OPEN PROJECT / CAPABILITY DETAILS
-               ========================================= */
-
-            function openDetails(type, id) {
-
-                const collection =
-                    type === "project"
-                        ? projectDetails
-                        : capabilityDetails;
-
-                const item = collection[id];
-
-                if (!item) {
-                    console.error("ADARSH.EXE: No details found for", type, id);
-                    return;
-                }
-
-                if (!dialog || !eyebrow || !title || !summary || !description || !gallery || !meta || !tags) {
-                    console.error("ADARSH.EXE: One or more project-details popup elements are missing.");
-                    return;
-                }
-
-                eyebrow.textContent = item.eyebrow || "PROJECT DETAILS";
-                title.textContent = item.title || "Project Details";
-                summary.textContent = item.summary || "";
-                description.textContent = item.description || "";
-
-
-                gallery.replaceChildren();
-
-                meta.replaceChildren();
-
-                tags.replaceChildren();
-
-
-
-                /* PROJECT IMAGES */
-
-                if (
-                    Array.isArray(item.images) &&
-                    item.images.length > 0
-                ) {
-
-                    item.images.forEach((imageInfo) => {
-
-                        const figure =
-                            document.createElement("figure");
-
-                        const image =
-                            document.createElement("img");
-
-
-                        image.src = imageInfo.src;
-
-                        image.alt =
-                            imageInfo.alt || item.title;
-
-                        image.loading = "lazy";
-
-
-                        image.addEventListener(
-                            "error",
-                            () => {
-
-                                figure.replaceChildren();
-
-                                const note =
-                                    document.createElement("p");
-
-                                note.className =
-                                    "detail-dialog__image-note";
-
-                                note.textContent =
-                                    "Project image not found. Check the image filename and folder path.";
-
-                                figure.appendChild(note);
-
-                            },
-                            { once: true }
-                        );
-
-
-                        figure.appendChild(image);
-
-
-                        if (imageInfo.caption) {
-
-                            const caption =
-                                document.createElement("figcaption");
-
-                            caption.textContent =
-                                imageInfo.caption;
-
-                            figure.appendChild(caption);
-
-                        }
-
-
-                        gallery.appendChild(figure);
-
-                    });
-
-                }
-
-
-
-                /* PROJECT INFORMATION */
-
-                item.meta.forEach(([label, value]) => {
-
-                    const wrapper =
-                        document.createElement("div");
-
-                    wrapper.className =
-                        "detail-dialog__meta-item";
-
-
-                    const term =
-                        document.createElement("dt");
-
-                    term.textContent = label;
-
-
-                    const detail =
-                        document.createElement("dd");
-
-                    detail.textContent = value;
-
-
-                    wrapper.append(term, detail);
-
-                    meta.appendChild(wrapper);
-
-                });
-
-
-
-                /* PROJECT TAGS */
-
-                item.tags.forEach((tagText) => {
-
-                    const tag =
-                        document.createElement("span");
-
-                    tag.className =
-                        "detail-dialog__tag";
-
-                    tag.textContent = tagText;
-
-                    tags.appendChild(tag);
-
-                });
-
-
-
-                if (!dialog.open) {
-                    // Use the native modal API where available, with an open-attribute fallback.
-                    if (typeof dialog.showModal === "function") {
-                        try {
-                            dialog.showModal();
-                        } catch (error) {
-                            console.warn("ADARSH.EXE: showModal() failed; using the open fallback.", error);
-                            dialog.setAttribute("open", "");
-                        }
-                    } else {
-                        dialog.setAttribute("open", "");
-                    }
-                }
-
-            }
-
-
-
-            /* =========================================
-               PROJECT / CAPABILITY DETAIL TRIGGERS
-               Bind directly to each trigger. This avoids relying on
-               document-level event delegation and makes every link/card
-               open its matching detail popup consistently.
-               ========================================= */
-
-            document
-                .querySelectorAll("[data-detail-type][data-detail-id]")
-                .forEach((trigger) => {
-                    trigger.addEventListener("click", (event) => {
-                        event.preventDefault();
-
-                        const type = trigger.getAttribute("data-detail-type");
-                        const id = trigger.getAttribute("data-detail-id");
-
-                        openDetails(type, id);
-                    });
-                });
-
-
-
-            /* =========================================
-               KEYBOARD ACCESSIBILITY
-               ========================================= */
-
-            document.addEventListener("keydown", (event) => {
-
-                const card =
-                    event.target.closest(
-                        '.capability-card[data-detail-type="capability"][data-detail-id]'
-                    );
-
-
-                if (
-                    !card ||
-                    (event.key !== "Enter" && event.key !== " ")
-                ) {
-                    return;
-                }
-
-
-                event.preventDefault();
-
-
-                openDetails(
-                    card.dataset.detailType,
-                    card.dataset.detailId
-                );
-
-            });
-
-
-
-            /* =========================================
-               CLOSE POPUP
-               ========================================= */
-
-            if (closeButton && dialog) {
-                closeButton.addEventListener("click", () => {
-                    if (typeof dialog.close === "function") {
-                        dialog.close();
-                    } else {
-                        dialog.removeAttribute("open");
-                    }
-                });
-            }
-
-
-            /* CLOSE ON BACKDROP CLICK */
-
-            if (dialog) {
-                dialog.addEventListener("click", (event) => {
-                    if (event.target === dialog) {
-                        if (typeof dialog.close === "function") {
-                            dialog.close();
-                        } else {
-                            dialog.removeAttribute("open");
-                        }
-                    }
-                });
-            }
-
-
-        })();
-
-    </script>
-
 </body>
 
 </html>
